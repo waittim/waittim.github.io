@@ -77,6 +77,15 @@ plugins:
   - jekyll-sitemap
   - jekyll-redirect-from
 
+# GitHub Pages plugin settings
+# Prevent GitHub Pages default plugins from processing Markdown files without front matter
+# (such as index.md) as HTML pages and overwriting index.html.
+optional_front_matter:
+  enabled: false
+
+readme_index:
+  enabled: false
+
 
 
 
