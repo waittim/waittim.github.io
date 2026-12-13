@@ -19,7 +19,7 @@ Due to copyright issues and confidentiality agreements, the dashboard is shown w
 2. Select the topics and questions you want to analyze in detail, and obtain key figures, visualization results, and time-series visualizations for a single question.
 3. Select topics and questions for cross-analysis to get visual results for cross-analysis.
 
-![demo-home.png](/img/posts/2020-02-19-lapop-dashboard/lapop-dashboard.png)
+![Home screen of the LAPOP survey data dashboard built with Shiny](/img/posts/2020-02-19-lapop-dashboard/lapop-dashboard.webp)
 
 **[Click here to open the dashboard](https://zekun.shinyapps.io/LAPOP-shiny-dashboard/)**
 
@@ -33,4 +33,4 @@ Project GitHub page: [LAPOP-shiny-dashboard](https://github.com/waittim/LAPOP-sh
 - [Super-Fast In-Browser Face Mask Detection](https://www.zekun.blog/2020/11/27/mask-detection/index.md): WearMask: a super-fast in-browser face mask detector that runs locally with NCNN and WebAssembly.
 
 Older: [Cashbox Magazine Song Chart Analysis](https://www.zekun.blog/2020/02/15/song-analysis/index.md)
-Newer: [COVID-19 Data Exploration (WIP)](https://www.zekun.blog/2020/03/19/COVID-19-EDA/index.md)
+Newer: [COVID-19 Data Exploration (Early 2020)](https://www.zekun.blog/2020/03/19/COVID-19-EDA/index.md)

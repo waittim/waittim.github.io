@@ -163,7 +163,7 @@ Canonical: https://www.zekun.blog/tags/
 ## EDA
 
 - [Social inequality and cultural factors impact the awareness and reaction during the cryptic transmission period of the pandemic](https://www.zekun.blog/2025/02/01/paper-social-inequality-pandemic/index.md): 2025-02-01
-- [COVID-19 Data Exploration (WIP)](https://www.zekun.blog/2020/03/19/COVID-19-EDA/index.md): 2020-03-19
+- [COVID-19 Data Exploration (Early 2020)](https://www.zekun.blog/2020/03/19/COVID-19-EDA/index.md): 2020-03-19
 - [Cashbox Magazine Song Chart Analysis](https://www.zekun.blog/2020/02/15/song-analysis/index.md): 2020-02-15
 - [Think Strategically and Get Jobs - H1B Visa Analysis](https://www.zekun.blog/2019/12/12/h1b-analysis/index.md): 2019-12-12
 - [What makes a trending video?](https://www.zekun.blog/2019/10/29/trending-video/index.md): 2019-10-29
@@ -172,7 +172,7 @@ Canonical: https://www.zekun.blog/tags/
 
 - [Social inequality and cultural factors impact the awareness and reaction during the cryptic transmission period of the pandemic](https://www.zekun.blog/2025/02/01/paper-social-inequality-pandemic/index.md): 2025-02-01
 - [WearMask: Fast in-browser face mask detection with serverless edge computing for COVID-19](https://www.zekun.blog/2023/01/01/paper-wearmask-fast-in-browser/index.md): 2023-01-01
-- [COVID-19 Data Exploration (WIP)](https://www.zekun.blog/2020/03/19/COVID-19-EDA/index.md): 2020-03-19
+- [COVID-19 Data Exploration (Early 2020)](https://www.zekun.blog/2020/03/19/COVID-19-EDA/index.md): 2020-03-19
 
 ## Data Science
 
@@ -278,7 +278,7 @@ Canonical: https://www.zekun.blog/tags/
 
 ## R
 
-- [COVID-19 Data Exploration (WIP)](https://www.zekun.blog/2020/03/19/COVID-19-EDA/index.md): 2020-03-19
+- [COVID-19 Data Exploration (Early 2020)](https://www.zekun.blog/2020/03/19/COVID-19-EDA/index.md): 2020-03-19
 - [LAPOP Data Dashboard](https://www.zekun.blog/2020/02/19/LAPOP-dashboard/index.md): 2020-02-19
 - [Cashbox Magazine Song Chart Analysis](https://www.zekun.blog/2020/02/15/song-analysis/index.md): 2020-02-15
 - [Think Strategically and Get Jobs - H1B Visa Analysis](https://www.zekun.blog/2019/12/12/h1b-analysis/index.md): 2019-12-12
@@ -295,7 +295,7 @@ Canonical: https://www.zekun.blog/tags/
 
 ## Visualization
 
-- [COVID-19 Data Exploration (WIP)](https://www.zekun.blog/2020/03/19/COVID-19-EDA/index.md): 2020-03-19
+- [COVID-19 Data Exploration (Early 2020)](https://www.zekun.blog/2020/03/19/COVID-19-EDA/index.md): 2020-03-19
 - [LAPOP Data Dashboard](https://www.zekun.blog/2020/02/19/LAPOP-dashboard/index.md): 2020-02-19
 - [Visualization Cheat Sheet](https://www.zekun.blog/2019/09/13/visualization-cheatsheet/index.md): 2019-09-13
 

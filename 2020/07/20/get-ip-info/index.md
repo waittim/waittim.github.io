@@ -180,5 +180,5 @@ With this method, you can convert IP address information into actual addresses, 
 - [WearMask - Face Mask Detection Project Details](https://www.zekun.blog/2020/12/01/mask-detection-report/index.md): Project details behind WearMask, a low-cost local face mask detection setup for small businesses and public spaces.
 - [Super-Fast In-Browser Face Mask Detection](https://www.zekun.blog/2020/11/27/mask-detection/index.md): WearMask: a super-fast in-browser face mask detector that runs locally with NCNN and WebAssembly.
 
-Older: [COVID-19 Data Exploration (WIP)](https://www.zekun.blog/2020/03/19/COVID-19-EDA/index.md)
+Older: [COVID-19 Data Exploration (Early 2020)](https://www.zekun.blog/2020/03/19/COVID-19-EDA/index.md)
 Newer: [Darknet to Keras - Model Transformation](https://www.zekun.blog/2020/10/25/darknet2keras/index.md)

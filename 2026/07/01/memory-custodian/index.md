@@ -23,7 +23,7 @@ Without persistent project memory, developers are forced to repeat themselves—
 * [View MemoryCustodian on GitHub](https://github.com/waittim/MemoryCustodian)
 * [Explore the NightNotes example](https://github.com/waittim/MemoryCustodian/tree/main/examples/nightnotes-video-demo)
 
-<img class="theme-surface" src="/img/posts/2026-07-01-memory-custodian/gallery-hero.png" alt="MemoryCustodian hero: give coding agents a project memory with plain Markdown, repo-native storage, and task-focused context routed through manifest.md" title="MemoryCustodian: project memory for coding agents" width="1270" height="760" loading="eager" decoding="async">
+<img class="theme-surface" src="/img/posts/2026-07-01-memory-custodian/gallery-hero.webp" alt="MemoryCustodian hero: give coding agents a project memory with plain Markdown, repo-native storage, and task-focused context routed through manifest.md" title="MemoryCustodian: project memory for coding agents" width="1270" height="760" loading="eager" decoding="async">
 
 ---
 
@@ -33,7 +33,7 @@ Source code describes what a system does today, but rarely explains the architec
 
 Because new agent sessions do not inherit that unwritten context, developers find themselves repeating past explanations. For example, when an agent suggests introducing SQLite into a repository where persistent files must remain plain text, the developer explains the constraint in chat. Days later, a fresh agent session proposes SQLite again. The failure is not the model's reasoning capability; it is that the architectural rationale was never committed somewhere subsequent sessions could discover it.
 
-<img class="theme-surface" src="/img/posts/2026-07-01-memory-custodian/gallery-problem-solution.png" alt="Side-by-side comparison: new agent sessions often start from zero versus MemoryCustodian restoring decisions, constraints, rejected approaches, and current project context into focused task context" title="Without project memory vs MemoryCustodian" width="1270" height="760" loading="lazy" decoding="async">
+<img class="theme-surface" src="/img/posts/2026-07-01-memory-custodian/gallery-problem-solution.webp" alt="Side-by-side comparison: new agent sessions often start from zero versus MemoryCustodian restoring decisions, constraints, rejected approaches, and current project context into focused task context" title="Without project memory vs MemoryCustodian" width="1270" height="760" loading="lazy" decoding="async">
 
 ---
 
@@ -68,7 +68,7 @@ Do not modify any files.
 
 The prompt does not mention JSON, SQLite, offline operation, or dependency restrictions. The agent recovers those facts directly from the repository’s project memory—allowing a new session to recover the project’s durable reasoning without loading an entire conversation history.
 
-<img class="theme-surface" src="/img/posts/2026-07-01-memory-custodian/gallery-nightnotes-demo.png" alt="NightNotes demo workflow: a new agent session loads project memory, recovers the JSON persistence decision, avoids the rejected SQLite path, and produces a correct plan without prior chat history" title="NightNotes reproducible planning demo" width="1270" height="760" loading="lazy" decoding="async">
+<img class="theme-surface" src="/img/posts/2026-07-01-memory-custodian/gallery-nightnotes-demo.webp" alt="NightNotes demo workflow: a new agent session loads project memory, recovers the JSON persistence decision, avoids the rejected SQLite path, and produces a correct plan without prior chat history" title="NightNotes reproducible planning demo" width="1270" height="760" loading="lazy" decoding="async">
 
 Validate the NightNotes memory and read the planning context:
 

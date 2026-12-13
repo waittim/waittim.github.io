@@ -1,4 +1,4 @@
-# COVID-19 Data Exploration (WIP)
+# COVID-19 Data Exploration (Early 2020)
 
 Exploration and visualization of COVID-19-related data
 
@@ -88,7 +88,7 @@ animate(
 anim_save("output.gif")
 ```
 
-![](/img/posts/2020-03-19-covid-19-eda/covid-trend.gif)
+<video src="/img/posts/2020-03-19-covid-19-eda/covid-trend.mp4" width="1000" height="500" style="max-width: 100%; height: auto;" autoplay loop muted playsinline aria-label="Animated line chart of confirmed COVID-19 cases outside China by country through 2020-02-29; Korea, Italy and Iran rise fastest"></video>
 
 
 Project GitHub page: [COVID-19-EDA](https://github.com/waittim/COVID-19-EDA)

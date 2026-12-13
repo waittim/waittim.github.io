@@ -68,6 +68,14 @@ exclude:
   - .venv-img
 anchorjs: true                          # if you want to customize anchor. check out line:181 of `post.html`
 
+# Keep the H1B map's iframe document out of sitemap.xml; the post that embeds it
+# and /gallery/h1b-map/ are the pages to index.
+defaults:
+  - scope:
+      path: "gallery/h1b-map/data.html"
+    values:
+      sitemap: false
+
 
 
 # Gems

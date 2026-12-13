@@ -17,7 +17,7 @@ The paper has been published at [PNAS Nexus](https://doi.org/10.1093/pnasnexus/p
 ## Related
 
 - [WearMask: Fast in-browser face mask detection with serverless edge computing for COVID-19](https://www.zekun.blog/2023/01/01/paper-wearmask-fast-in-browser/index.md): Paper summary: WearMask brings fast in-browser face mask detection with serverless edge computing for COVID-19.
-- [COVID-19 Data Exploration (WIP)](https://www.zekun.blog/2020/03/19/COVID-19-EDA/index.md): Early exploratory analysis and visualization of COVID-19 data while the pandemic was still unfolding.
+- [COVID-19 Data Exploration (Early 2020)](https://www.zekun.blog/2020/03/19/COVID-19-EDA/index.md): Early exploratory analysis and visualization of COVID-19 data while the pandemic was still unfolding.
 - [Think Strategically and Get Jobs - H1B Visa Analysis](https://www.zekun.blog/2019/12/12/h1b-analysis/index.md): Analyze H-1B petition data to help international data science students strategize their U.S. job search.
 
 Older: [Characterizing browser-based medical imaging AI with serverless edge computing: towards addressing clinical data security constraints](https://www.zekun.blog/2023/04/10/paper-browser-based-medical-imaging-ai/index.md)

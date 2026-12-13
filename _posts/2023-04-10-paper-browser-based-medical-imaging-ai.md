@@ -14,6 +14,12 @@ authors:
     - name: Kim Sandler
     - name: Bennett A. Landman
     - name: Yuankai Huo
+paper:
+    doi: "10.1117/12.2653626"
+    venue: "Medical Imaging 2023: Imaging Informatics for Healthcare, Research, and Applications"
+    venue_type: conference
+    published: 2023-04-10
+    publisher: "SPIE"
 description: "Paper summary: characterizing browser-based medical imaging AI with serverless edge computing under clinical data constraints."
 header-img: img/headers/post-bg-unix-linux.jpg
 catalog: true

@@ -11,6 +11,15 @@ authors:
     - name: Changlong Sun
     - name: Yong-Yeol Ahn
     - name: Johan Bollen
+paper:
+    doi: "10.1093/pnasnexus/pgaf043"
+    venue: "PNAS Nexus"
+    venue_type: journal
+    published: 2025-02-01
+    publisher: "Oxford University Press"
+    volume: 4
+    issue: 2
+    issn: "2752-6542"
 description: "Paper note on how social inequality and cultural factors shaped awareness and reaction during cryptic pandemic transmission."
 header-img: img/headers/post-bg-unix-linux.jpg
 catalog: true

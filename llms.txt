@@ -59,13 +59,13 @@ Each link below is the Markdown version of a page. The human page is the same pa
 - [K-Means-Based Anomalous Email Detection in PySpark](https://www.zekun.blog/2021/05/05/kmeans-anomaly-detection/index.md): 2021-05-05. Detect anomalous emails with MinHash and K-Means in PySpark, demonstrated in a Colab-friendly workflow.
 - [Darknet to Keras - Model Transformation](https://www.zekun.blog/2020/10/25/darknet2keras/index.md): 2020-10-25. Convert Darknet models to Keras/TensorFlow 2.0 for easier training and deployment workflows.
 - [How to Get Information from an IP Address?](https://www.zekun.blog/2020/07/20/get-ip-info/index.md): 2020-07-20. A short tutorial on looking up IP geolocation with MaxMind GeoLite2 and the Python geoip2 library.
-- [COVID-19 Data Exploration (WIP)](https://www.zekun.blog/2020/03/19/COVID-19-EDA/index.md): 2020-03-19. Early exploratory analysis and visualization of COVID-19 data while the pandemic was still unfolding.
+- [COVID-19 Data Exploration (Early 2020)](https://www.zekun.blog/2020/03/19/COVID-19-EDA/index.md): 2020-03-19. Early exploratory analysis and visualization of COVID-19 data while the pandemic was still unfolding.
 - [LAPOP Data Dashboard](https://www.zekun.blog/2020/02/19/LAPOP-dashboard/index.md): 2020-02-19. A Shiny dashboard prototype for exploring LAPOP survey data with interactive filters and charts.
 - [Cashbox Magazine Song Chart Analysis](https://www.zekun.blog/2020/02/15/song-analysis/index.md): 2020-02-15. An end-to-end data analysis pipeline using Cashbox Magazine song chart history, from cleaning to visualization.
 - [Think Strategically and Get Jobs - H1B Visa Analysis](https://www.zekun.blog/2019/12/12/h1b-analysis/index.md): 2019-12-12. Analyze H-1B petition data to help international data science students strategize their U.S. job search.
 - [As data scientists, what should we do?](https://www.zekun.blog/2019/12/11/ds-applications/index.md): 2019-12-11. A talk-oriented look at what data scientists do across a product launch, from framing to decision support.
 - [What makes a trending video?](https://www.zekun.blog/2019/10/29/trending-video/index.md): 2019-10-29. Explore patterns in trending YouTube videos and the features associated with rising popularity.
-- [Visualization Cheat Sheet](https://www.zekun.blog/2019/09/13/visualization-cheatsheet/index.md): 2019-09-13. A compact cheat sheet for choosing charts and visual encodings when exploring and presenting data.
+- [Visualization Cheat Sheet](https://www.zekun.blog/2019/09/13/visualization-cheatsheet/index.md): 2019-09-13, updated 2026-12-12. A one-page data visualization cheat sheet based on Storytelling with Data: context, Gestalt principles, chart choice, preattentive attributes, and decluttering.
 
 ## Optional
 

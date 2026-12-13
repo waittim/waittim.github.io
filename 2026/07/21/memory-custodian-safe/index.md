@@ -34,7 +34,7 @@ Once memory becomes durable, forgetting is no longer a simple text-editing opera
 
 Together, these choices treat forgetting as a governed state transition rather than an invisible side effect.
 
-<img class="theme-surface" src="/img/posts/2026-07-21-memory-custodian-safe/gallery-safe-forgetting.png" alt="Safe forgetting workflow: Preview generates a dry-run plan, Review checks semantic units and blockers (flagging broad matches that require --allow-broad-match), Apply re-runs with --apply; supports soft, hard, and purge modes over plain Markdown" title="Memory you can review—and safely forget" width="1270" height="760" loading="lazy" decoding="async">
+<img class="theme-surface" src="/img/posts/2026-07-21-memory-custodian-safe/gallery-safe-forgetting.webp" alt="Safe forgetting workflow: Preview generates a dry-run plan, Review checks semantic units and blockers (flagging broad matches that require --allow-broad-match), Apply re-runs with --apply; supports soft, hard, and purge modes over plain Markdown" title="Memory you can review—and safely forget" width="1270" height="760" loading="lazy" decoding="async">
 
 *For a broad-match plan, apply requires both `--apply` and `--allow-broad-match`. The latter acknowledges broad-match risk; it does not override unsupported matches or other blockers.*
 

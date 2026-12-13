@@ -82,7 +82,7 @@ Because every task loads the entire file, a simple documentation edit receives d
 
 ## Manifest Routing: Memory Is Not Context
 
-<img class="theme-surface" src="{{ "/img/posts/2026-07-20-memory-custodian-tech-design/gallery-how-it-works.png" | relative_url }}" alt="How MemoryCustodian works: a coding agent reads manifest.md and brief.md, identifies the task type, then loads only task-matched memory into focused context while optional files such as archive stay out by default" title="Manifest routing for task-matched memory" width="1270" height="760" loading="lazy" decoding="async">
+<img class="theme-surface" src="{{ "/img/posts/2026-07-20-memory-custodian-tech-design/gallery-how-it-works.webp" | relative_url }}" alt="How MemoryCustodian works: a coding agent reads manifest.md and brief.md, identifies the task type, then loads only task-matched memory into focused context while optional files such as archive stay out by default" title="Manifest routing for task-matched memory" width="1270" height="760" loading="lazy" decoding="async">
 
 Plain text alone does not solve the problem.
 

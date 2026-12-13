@@ -54,6 +54,34 @@
     <meta property="article:modified_time" content="{{ page.updated | default: page.date | date_to_xmlschema }}">
     <meta property="article:author" content="{{ page.author | default: site.author_name | escape }}">
     {% endif %}
+    {% if page.paper %}
+    {% assign paper_by_site_author = false %}
+    {% for author in page.authors %}{% if author.name == site.author_name %}{% assign paper_by_site_author = true %}{% endif %}{% endfor %}
+    {% if paper_by_site_author %}
+    <!-- Google Scholar metadata. Only on papers the site author co-wrote, so a note on someone else's paper is not listed as a version of it. -->
+    <meta name="citation_title" content="{{ page.title | escape }}">
+    {% for author in page.authors %}
+    <meta name="citation_author" content="{{ author.name | escape }}">
+    {% endfor %}
+    <meta name="citation_publication_date" content="{{ page.paper.published | date: '%Y/%m/%d' }}">
+    {% if page.paper.venue_type == 'journal' %}
+    <meta name="citation_journal_title" content="{{ page.paper.venue | escape }}">
+    {% else %}
+    <meta name="citation_conference_title" content="{{ page.paper.venue | escape }}">
+    {% endif %}
+    {% if page.paper.publisher %}<meta name="citation_publisher" content="{{ page.paper.publisher | escape }}">{% endif %}
+    {% if page.paper.volume %}<meta name="citation_volume" content="{{ page.paper.volume }}">{% endif %}
+    {% if page.paper.issue %}<meta name="citation_issue" content="{{ page.paper.issue }}">{% endif %}
+    {% if page.paper.first_page %}<meta name="citation_firstpage" content="{{ page.paper.first_page }}">{% endif %}
+    {% if page.paper.last_page %}<meta name="citation_lastpage" content="{{ page.paper.last_page }}">{% endif %}
+    {% if page.paper.issn %}<meta name="citation_issn" content="{{ page.paper.issn }}">{% endif %}
+    <meta name="citation_doi" content="{{ page.paper.doi }}">
+    <meta name="citation_abstract_html_url" content="{{ page.url | absolute_url }}">
+    {% endif %}
+    {% endif %}
+    {% capture ld_author %}{% if page.authors %}[
+            {% for author in page.authors %}{% if author.name == site.author_name %}{ "@id": "{{ '/' | absolute_url }}#zekun-wang" }{% else %}{ "@type": "Person", "name": {{ author.name | jsonify }}{% if author.url %}, "url": {{ author.url | absolute_url | jsonify }}{% endif %} }{% endif %}{% unless forloop.last %},{% endunless %}{% endfor %}
+          ]{% elsif page.author == site.author_name %}{ "@id": "{{ '/' | absolute_url }}#zekun-wang" }{% else %}{ "@type": "Person", "name": {{ page.author | default: site.author_name | jsonify }} }{% endif %}{% endcapture %}
 
     <!-- Machine-readable site and author identity -->
     <script type="application/ld+json">
@@ -81,6 +109,8 @@
           "@type": "Person",
           "@id": "{{ '/' | absolute_url }}#zekun-wang",
           "name": {{ site.author_name | jsonify }},
+          "alternateName": "王泽坤",
+          "jobTitle": "Machine Learning Engineer",
           "url": "{{ '/about/' | absolute_url }}",
           "image": "{{ site.sidebar-avatar | absolute_url }}",
           "sameAs": [{%- assign same_as_sep = "" -%}
@@ -110,12 +140,22 @@
           "dateModified": "{{ page.updated | default: page.date | date_to_xmlschema }}",
           "inLanguage": "en"{% if page.tags %},
           "keywords": {{ page.tags | jsonify }}{% endif %},
-          "author": {% if page.authors %}[
-            {% for author in page.authors %}{% if author.name == site.author_name %}{ "@id": "{{ '/' | absolute_url }}#zekun-wang" }{% else %}{ "@type": "Person", "name": {{ author.name | jsonify }}{% if author.url %}, "url": {{ author.url | absolute_url | jsonify }}{% endif %} }{% endif %}{% unless forloop.last %},{% endunless %}{% endfor %}
-          ]{% elsif page.author == site.author_name %}{ "@id": "{{ '/' | absolute_url }}#zekun-wang" }{% else %}{ "@type": "Person", "name": {{ page.author | default: site.author_name | jsonify }} }{% endif %},
+          "author": {{ ld_author }},
           "publisher": { "@id": "{{ '/' | absolute_url }}#zekun-wang" },
-          "isPartOf": { "@id": "{{ '/' | absolute_url }}#website" }
-        },
+          "isPartOf": { "@id": "{{ '/' | absolute_url }}#website" }{% if page.paper %},
+          "about": { "@id": "https://doi.org/{{ page.paper.doi }}" }{% endif %}
+        },{% if page.paper %}
+        {
+          "@type": "ScholarlyArticle",
+          "@id": "https://doi.org/{{ page.paper.doi }}",
+          "url": "https://doi.org/{{ page.paper.doi }}",
+          "headline": {{ page.title | jsonify }},
+          "author": {{ ld_author }},
+          "datePublished": "{{ page.paper.published | date: '%Y-%m-%d' }}",
+          "identifier": { "@type": "PropertyValue", "propertyID": "DOI", "value": {{ page.paper.doi | jsonify }} },
+          "isPartOf": { "@type": "{% if page.paper.venue_type == 'journal' %}Periodical{% else %}CreativeWork{% endif %}", "name": {{ page.paper.venue | jsonify }}{% if page.paper.issn %}, "issn": {{ page.paper.issn | jsonify }}{% endif %} }{% if page.paper.publisher %},
+          "publisher": { "@type": "Organization", "name": {{ page.paper.publisher | jsonify }} }{% endif %}
+        },{% endif %}
         {
           "@type": "BreadcrumbList",
           "@id": "{{ page.url | absolute_url }}#breadcrumb",

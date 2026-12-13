@@ -11,6 +11,17 @@ authors:
     - name: Peter C. Louis
     - name: Lee E. Wheless
     - name: Yuankai Huo
+paper:
+    doi: "10.2352/EI.2023.35.11.HPCI-229"
+    venue: "Electronic Imaging"
+    venue_type: conference
+    published: 2023-01-16
+    publisher: "Society for Imaging Science and Technology"
+    volume: 35
+    issue: 11
+    first_page: "229-1"
+    last_page: "229-6"
+    issn: "2470-1173"
 description: "Paper summary: WearMask brings fast in-browser face mask detection with serverless edge computing for COVID-19."
 header-img: img/headers/post-bg-unix-linux.jpg
 catalog: true
