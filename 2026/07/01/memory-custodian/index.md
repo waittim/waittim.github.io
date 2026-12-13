@@ -39,9 +39,7 @@ Because new agent sessions do not inherit that unwritten context, developers fin
 
 ## See It in Action
 
-<p id="demo">
-<iframe width="700" height="393" src="https://www.youtube-nocookie.com/embed/ujn1ALilIm4" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</p>
+[Video: MemoryCustodian — Give your coding agents a project memory.](https://www.youtube.com/watch?v=ujn1ALilIm4)
 
 The MemoryCustodian repository includes an intentionally incomplete example project called [NightNotes](https://github.com/waittim/MemoryCustodian/tree/main/examples/nightnotes-video-demo).
 
@@ -161,6 +159,7 @@ MemoryCustodian focuses on a smaller set of durable knowledge:
 * Rejected approaches that should not quietly return
 * Subsystem-specific knowledge
 * Repeated corrections and stable preferences
+
 Rather than attempting to maximize stored context, MemoryCustodian focuses on providing useful continuity with minimal context overhead. Agents or human developers evaluate what an assertion means—whether it is a decision, a constraint, a candidate idea, or a rejected approach—while the deterministic CLI validates schema integrity, resolves routes, and safely updates disk state. How that boundary works, and how deletions remain reviewable, are explored in the [technical design](/2026/07/20/memory-custodian-tech-design/) and [safe forgetting](/2026/07/21/memory-custodian-safe/) articles.
 
 ---
@@ -297,7 +296,7 @@ No. Routine operation is local and repo-native. The design favors transparent fi
 
 ## Related
 
-- [Designing the Review Loop in Slides Thief](https://www.zekun.blog/2026/10/15/slides-thief-review-loop/index.md): How Slides Thief 3.0 turns uncertain detections into an actionable review queue with explicit reasons, export boundaries, recoverable state, and batch geometry reuse.
+- [Designing the Review Loop in Slides Thief](https://www.zekun.blog/2026/10/15/slides-thief-review-loop/index.md): How Slides Thief 3.0 turns uncertain detections into a review queue: clear reasons, safe export boundaries, recoverable state, and batch geometry reuse.
 - [Slides Thief 2.0: From Rectangle Heuristics to Evidence-Aware Review](https://www.zekun.blog/2026/08/01/slides-thief-2-detection/index.md): How Slides Thief 2.0 combines multiple detectors, candidate scoring, local refinement, and batch geometry for more reliable browser-local correction.
 - [WearMask - Face Mask Detection Project Details](https://www.zekun.blog/2020/12/01/mask-detection-report/index.md): Project details behind WearMask, a low-cost local face mask detection setup for small businesses and public spaces.
 

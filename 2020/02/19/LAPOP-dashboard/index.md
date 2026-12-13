@@ -29,7 +29,7 @@ Project GitHub page: [LAPOP-shiny-dashboard](https://github.com/waittim/LAPOP-sh
 ## Related
 
 - [Slides Thief 2.0: From Rectangle Heuristics to Evidence-Aware Review](https://www.zekun.blog/2026/08/01/slides-thief-2-detection/index.md): How Slides Thief 2.0 combines multiple detectors, candidate scoring, local refinement, and batch geometry for more reliable browser-local correction.
-- [Slides Thief - Turn Photographed Presentation Slides into Clean PDFs](https://www.zekun.blog/2026/07/13/slides-thief/index.md): Slides Thief is a browser-based tool that turns photographed presentation slides into perspective-corrected images and clean PDFs, with all processing performed locally.
+- [Slides Thief - Turn Photographed Presentation Slides into Clean PDFs](https://www.zekun.blog/2026/07/13/slides-thief/index.md): Turn photos of presentation slides into straightened images and clean PDFs. Slides Thief runs entirely in your browser, so photos never leave your device.
 - [Super-Fast In-Browser Face Mask Detection](https://www.zekun.blog/2020/11/27/mask-detection/index.md): WearMask: a super-fast in-browser face mask detector that runs locally with NCNN and WebAssembly.
 
 Older: [Cashbox Magazine Song Chart Analysis](https://www.zekun.blog/2020/02/15/song-analysis/index.md)

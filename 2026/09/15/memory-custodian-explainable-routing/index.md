@@ -2,7 +2,7 @@
 
 Deterministic and inspectable context routing in MemoryCustodian v0.11.0
 
-> Why selective agent-memory routing needs inspectable module dispositions, completeness diagnostics, strict gates, and explicit omission—not hidden retrieval guesses.
+> Selective memory loading for coding agents should show what it left out and why. How MemoryCustodian makes context routing deterministic and inspectable.
 
 - Canonical: https://www.zekun.blog/2026/09/15/memory-custodian-explainable-routing/
 - Published: 2026-09-15
@@ -252,7 +252,7 @@ No. Local overlays allow developers to configure personal preferences (such as t
 
 ## Related
 
-- [Designing the Review Loop in Slides Thief](https://www.zekun.blog/2026/10/15/slides-thief-review-loop/index.md): How Slides Thief 3.0 turns uncertain detections into an actionable review queue with explicit reasons, export boundaries, recoverable state, and batch geometry reuse.
+- [Designing the Review Loop in Slides Thief](https://www.zekun.blog/2026/10/15/slides-thief-review-loop/index.md): How Slides Thief 3.0 turns uncertain detections into a review queue: clear reasons, safe export boundaries, recoverable state, and batch geometry reuse.
 - [Slides Thief 2.0: From Rectangle Heuristics to Evidence-Aware Review](https://www.zekun.blog/2026/08/01/slides-thief-2-detection/index.md): How Slides Thief 2.0 combines multiple detectors, candidate scoring, local refinement, and batch geometry for more reliable browser-local correction.
 - [Characterizing browser-based medical imaging AI with serverless edge computing: towards addressing clinical data security constraints](https://www.zekun.blog/2023/04/10/paper-browser-based-medical-imaging-ai/index.md): Paper summary: characterizing browser-based medical imaging AI with serverless edge computing under clinical data constraints.
 

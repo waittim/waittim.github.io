@@ -19,9 +19,9 @@ Each link below is the Markdown version of a page. The human page is the same pa
 
 ## Slides Thief Series
 
-- [Slides Thief - Turn Photographed Presentation Slides into Clean PDFs](https://www.zekun.blog/2026/07/13/slides-thief/index.md): 2026-07-13, updated 2026-07-22. Slides Thief is a browser-based tool that turns photographed presentation slides into perspective-corrected images and clean PDFs, with all processing performed locally.
+- [Slides Thief - Turn Photographed Presentation Slides into Clean PDFs](https://www.zekun.blog/2026/07/13/slides-thief/index.md): 2026-07-13, updated 2026-07-22. Turn photos of presentation slides into straightened images and clean PDFs. Slides Thief runs entirely in your browser, so photos never leave your device.
 - [Slides Thief 2.0: From Rectangle Heuristics to Evidence-Aware Review](https://www.zekun.blog/2026/08/01/slides-thief-2-detection/index.md): 2026-08-01. How Slides Thief 2.0 combines multiple detectors, candidate scoring, local refinement, and batch geometry for more reliable browser-local correction.
-- [Designing the Review Loop in Slides Thief](https://www.zekun.blog/2026/10/15/slides-thief-review-loop/index.md): 2026-10-15. How Slides Thief 3.0 turns uncertain detections into an actionable review queue with explicit reasons, export boundaries, recoverable state, and batch geometry reuse.
+- [Designing the Review Loop in Slides Thief](https://www.zekun.blog/2026/10/15/slides-thief-review-loop/index.md): 2026-10-15. How Slides Thief 3.0 turns uncertain detections into a review queue: clear reasons, safe export boundaries, recoverable state, and batch geometry reuse.
 
 ## MemoryCustodian Design Series
 
@@ -29,7 +29,7 @@ Each link below is the Markdown version of a page. The human page is the same pa
 - [Why Project Memory Should Be Plain Text and Repo-Native](https://www.zekun.blog/2026/07/20/memory-custodian-tech-design/index.md): 2026-07-20, updated 2026-07-23. Why durable coding-agent memory should use repo-native Markdown, Git review, manifest routing, and semantic entry boundaries.
 - [Designing Memory That Can Safely Forget](https://www.zekun.blog/2026/07/21/memory-custodian-safe/index.md): 2026-07-21, updated 2026-07-29. A design for bounded agent-memory forgetting using explicit modes, dry-run previews, semantic entries, and validated multi-file plans.
 - [What Should a Coding Agent Be Allowed to Remember?](https://www.zekun.blog/2026/08/26/memory-custodian-remember/index.md): 2026-08-26. Why coding-agent memory should earn authority through admission, identity, routing, mutation safety, and bounded erasure—not mere persistence.
-- [A Memory System Should Explain What It Did Not Load](https://www.zekun.blog/2026/09/15/memory-custodian-explainable-routing/index.md): 2026-09-15. Why selective agent-memory routing needs inspectable module dispositions, completeness diagnostics, strict gates, and explicit omission—not hidden retrieval guesses.
+- [A Memory System Should Explain What It Did Not Load](https://www.zekun.blog/2026/09/15/memory-custodian-explainable-routing/index.md): 2026-09-15. Selective memory loading for coding agents should show what it left out and why. How MemoryCustodian makes context routing deterministic and inspectable.
 - [A Memory System Should Survive an Interrupted Write](https://www.zekun.blog/2026/10/01/memory-custodian-crash-recovery/index.md): 2026-10-01. Why multi-file agent-memory mutations require repo-external transaction journaling, conditional rollback, audit blockers, and staged protocol migration.
 
 ## WearMask Series

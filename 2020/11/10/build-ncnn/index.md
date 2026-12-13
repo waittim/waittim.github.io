@@ -224,7 +224,7 @@ After getting **.param** and **.bin**, we can deploy the model to mobile devices
 
 - [Darknet to Keras - Model Transformation](https://www.zekun.blog/2020/10/25/darknet2keras/index.md): Convert Darknet models to Keras/TensorFlow 2.0 for easier training and deployment workflows.
 - [A Memory System Should Survive an Interrupted Write](https://www.zekun.blog/2026/10/01/memory-custodian-crash-recovery/index.md): Why multi-file agent-memory mutations require repo-external transaction journaling, conditional rollback, audit blockers, and staged protocol migration.
-- [A Memory System Should Explain What It Did Not Load](https://www.zekun.blog/2026/09/15/memory-custodian-explainable-routing/index.md): Why selective agent-memory routing needs inspectable module dispositions, completeness diagnostics, strict gates, and explicit omission—not hidden retrieval guesses.
+- [A Memory System Should Explain What It Did Not Load](https://www.zekun.blog/2026/09/15/memory-custodian-explainable-routing/index.md): Selective memory loading for coding agents should show what it left out and why. How MemoryCustodian makes context routing deterministic and inspectable.
 
 Older: [Darknet to Keras - Model Transformation](https://www.zekun.blog/2020/10/25/darknet2keras/index.md)
 Newer: [Tutorial for Compiling NCNN with WASM](https://www.zekun.blog/2020/11/15/build-ncnn-wasm/index.md)

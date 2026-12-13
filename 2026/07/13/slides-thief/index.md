@@ -2,7 +2,7 @@
 
 Just take photos of the slides—they are yours now.
 
-> Slides Thief is a browser-based tool that turns photographed presentation slides into perspective-corrected images and clean PDFs, with all processing performed locally.
+> Turn photos of presentation slides into straightened images and clean PDFs. Slides Thief runs entirely in your browser, so photos never leave your device.
 
 - Canonical: https://www.zekun.blog/2026/07/13/slides-thief/
 - Published: 2026-07-13

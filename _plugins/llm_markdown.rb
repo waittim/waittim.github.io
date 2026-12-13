@@ -14,6 +14,10 @@ module Jekyll
     priority :low
 
     RELATIVE_URL = /\{\{\s*(["'])([^"']+)\1\s*\|\s*relative_url\s*\}\}/.freeze
+    # {% include youtube.html id="..." title="..." %}: the HTML player facade means
+    # nothing in Markdown, so twins get a plain link to the video instead.
+    YOUTUBE_INCLUDE = /\{%-?\s*include\s+youtube\.html\s+(.*?)\s*-?%\}/m.freeze
+    INCLUDE_PARAM = /(\w+)="([^"]*)"/.freeze
 
     def generate(site)
       documents = {
@@ -185,9 +189,12 @@ module Jekyll
     end
 
     def post_markdown(site, post)
-      body = expand_relative_urls(site, post.content.to_s.dup)
+      body = expand_youtube_includes(expand_relative_urls(site, post.content.to_s.dup))
       if body.include?("relative_url")
         raise "Unresolved relative_url in #{post.relative_path}"
+      end
+      if body.include?("youtube.html")
+        raise "Unresolved youtube.html include in #{post.relative_path}"
       end
 
       lines = []
@@ -293,6 +300,15 @@ module Jekyll
       content.gsub(RELATIVE_URL) do
         path = Regexp.last_match(2)
         path.start_with?("/") ? "#{base}#{path}" : "#{base}/#{path}"
+      end
+    end
+
+    def expand_youtube_includes(content)
+      content.gsub(YOUTUBE_INCLUDE) do
+        tag = Regexp.last_match
+        params = tag[1].scan(INCLUDE_PARAM).to_h
+        raise "youtube.html include needs id and title: #{tag[0]}" unless params["id"] && params["title"]
+        md_link("Video: #{params["title"]}", "https://www.youtube.com/watch?v=#{params["id"]}")
       end
     end
 

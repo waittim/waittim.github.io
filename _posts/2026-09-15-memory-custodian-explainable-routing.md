@@ -6,7 +6,7 @@ subtitle: "Deterministic and inspectable context routing in MemoryCustodian v0.1
 date: 2026-09-15
 updated: 2026-09-15
 author: Zekun Wang
-description: "Why selective agent-memory routing needs inspectable module dispositions, completeness diagnostics, strict gates, and explicit omission—not hidden retrieval guesses."
+description: "Selective memory loading for coding agents should show what it left out and why. How MemoryCustodian makes context routing deterministic and inspectable."
 image: /img/headers/post-bg-computer-storage.jpeg
 series: MemoryCustodian Design Series
 series_nav_title: Explainable Routing

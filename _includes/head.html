@@ -32,6 +32,14 @@
     
     <!-- Canonical URL -->
     <link rel="canonical" href="{{ page.url | replace:'index.html','' | absolute_url }}">
+    {% comment %}
+      intro-header.html sets the header image as a CSS background, which the browser only
+      discovers after the stylesheets load. It is usually the LCP element, so request it early.
+      Keep this condition in step with the pages that include intro-header.html.
+    {% endcomment %}
+    {% if page.layout == 'post' or page.layout == 'page' or page.url == '/tags/' or page.url == '/search/' or page.url == '/404.html' %}
+    <link rel="preload" as="image" href="{{ page.header-img | default: site.header-img | prepend: "/" | relative_url }}" fetchpriority="high">
+    {% endif %}
     <link rel="describedby" type="text/markdown" href="{{ '/llms.txt' | absolute_url }}" title="LLM index">
     {% if page.layout == 'post' or page.url == '/' or page.url == '/about/' or page.url == '/tags/' or page.url == '/search/' %}
     <link rel="alternate" type="text/markdown" href="{{ page.url | append: 'index.md' | absolute_url }}" title="Markdown version">

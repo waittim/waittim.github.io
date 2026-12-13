@@ -16,7 +16,7 @@ tags:
     - Text Analysis
 ---
 
-<iframe src="https://docs.google.com/presentation/d/e/2PACX-1vT8PsgoYD97P7ZvBxpVM3aCGnxX7A5_3o_ep7CqbsbGbuq7-MWdeCIRbNUvqfyJYuRliseB9j0DuqeE/embed?start=false&loop=true&delayms=3000" frameborder="0" width="700" height="423" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
+<iframe title="Slides: Cashbox Magazine Song Chart Analysis" src="https://docs.google.com/presentation/d/e/2PACX-1vT8PsgoYD97P7ZvBxpVM3aCGnxX7A5_3o_ep7CqbsbGbuq7-MWdeCIRbNUvqfyJYuRliseB9j0DuqeE/embed?start=false&loop=true&delayms=3000" frameborder="0" width="700" height="423" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
 
 This article introduces the full picture of a data analysis pipeline by showing simple data import, feature engineering, and exploratory data analysis processes. The data used here is relatively clean, so almost no data cleaning is required beyond the analysis steps in this article.
 
@@ -376,7 +376,7 @@ wordcloud2(head(word_count,100),
            color = "#125FA0")
 ```
 
-<iframe src="{{ "/gallery/song-wordcloud/" | relative_url }}" frameborder="0" width="700" height="423" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
+<iframe title="Interactive word cloud of the most frequent words in Cashbox chart songs" src="{{ "/gallery/song-wordcloud/" | relative_url }}" frameborder="0" width="700" height="423" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
 
 
 #### Sentiment analysis of titles

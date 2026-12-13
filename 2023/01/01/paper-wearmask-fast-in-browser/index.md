@@ -26,7 +26,7 @@ The paper has been published at [Electronic Imaging](https://doi.org/10.2352/EI.
 ## Related
 
 - [Characterizing browser-based medical imaging AI with serverless edge computing: towards addressing clinical data security constraints](https://www.zekun.blog/2023/04/10/paper-browser-based-medical-imaging-ai/index.md): Paper summary: characterizing browser-based medical imaging AI with serverless edge computing under clinical data constraints.
-- [Designing the Review Loop in Slides Thief](https://www.zekun.blog/2026/10/15/slides-thief-review-loop/index.md): How Slides Thief 3.0 turns uncertain detections into an actionable review queue with explicit reasons, export boundaries, recoverable state, and batch geometry reuse.
+- [Designing the Review Loop in Slides Thief](https://www.zekun.blog/2026/10/15/slides-thief-review-loop/index.md): How Slides Thief 3.0 turns uncertain detections into a review queue: clear reasons, safe export boundaries, recoverable state, and batch geometry reuse.
 - [A Memory System Should Survive an Interrupted Write](https://www.zekun.blog/2026/10/01/memory-custodian-crash-recovery/index.md): Why multi-file agent-memory mutations require repo-external transaction journaling, conditional rollback, audit blockers, and staged protocol migration.
 
 Older: [K-Means-Based Anomalous Email Detection in PySpark](https://www.zekun.blog/2021/05/05/kmeans-anomaly-detection/index.md)

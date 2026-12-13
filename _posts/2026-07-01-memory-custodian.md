@@ -51,9 +51,7 @@ Because new agent sessions do not inherit that unwritten context, developers fin
 
 ## See It in Action
 
-<p id="demo">
-<iframe width="700" height="393" src="https://www.youtube-nocookie.com/embed/ujn1ALilIm4" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</p>
+{% include youtube.html id="ujn1ALilIm4" title="MemoryCustodian — Give your coding agents a project memory." anchor="demo" %}
 
 The MemoryCustodian repository includes an intentionally incomplete example project called [NightNotes](https://github.com/waittim/MemoryCustodian/tree/main/examples/nightnotes-video-demo).
 
@@ -173,6 +171,7 @@ MemoryCustodian focuses on a smaller set of durable knowledge:
 * Rejected approaches that should not quietly return
 * Subsystem-specific knowledge
 * Repeated corrections and stable preferences
+
 Rather than attempting to maximize stored context, MemoryCustodian focuses on providing useful continuity with minimal context overhead. Agents or human developers evaluate what an assertion means—whether it is a decision, a constraint, a candidate idea, or a rejected approach—while the deterministic CLI validates schema integrity, resolves routes, and safely updates disk state. How that boundary works, and how deletions remain reviewable, are explored in the [technical design](/2026/07/20/memory-custodian-tech-design/) and [safe forgetting](/2026/07/21/memory-custodian-safe/) articles.
 
 ---

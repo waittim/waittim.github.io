@@ -70,7 +70,7 @@ We wanted to look at how the number of applications differed per state over the 
 Here we can see that the states of California, Texas, New York, Michigan, Georgia, Pennsylvania, Florida, and Illinois are the states with the highest number of applications. The number of applicants is seen to increase over time (from 2015 to 2017) for Washington, Virginia and North Carolina. States that have the lowest number of applicants are Montana, Wyoming and South Dakota.
 
 
-<iframe src="/gallery/h1b-map/" frameborder="0" width="700" height="435" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
+<iframe title="Interactive map of H1B applications per state" src="/gallery/h1b-map/" frameborder="0" width="700" height="435" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
 
 # STEM
 
@@ -184,7 +184,7 @@ The worksite regulations implemented in 2015 can cause problems for consulting c
 
 #### Nationwide Overview
 
-<iframe src="/gallery/h1b-map/data.html" frameborder="0" width="700" height="435" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
+<iframe title="Interactive nationwide map of data-related H1B jobs" src="/gallery/h1b-map/data.html" frameborder="0" width="700" height="435" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
 
 This is an incomplete but interesting cartographic analysis (Fig. 14). The first thing we can see, however, is that the largest number of applications in data-related roles is coming from (starting from the West Coast to the East) Washington, California, Texas, Illinois, Georgia, Florida, New York, New Jersey, and Massachusetts.
 
@@ -264,7 +264,7 @@ Finally, although Tennessee is not the best for international students pursuing 
 
 
 # Slides
-<iframe src="https://docs.google.com/presentation/d/e/2PACX-1vQR_hrMRbhVNpoudmrkJRcPi3lTcSG0g1lYYnMOElPjTcrC_y1Bxk16DdwxUCLruMuoQEPX0n04Zc8k/embed?start=false&loop=false&delayms=3000" frameborder="0" width="700" height="423" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
+<iframe title="Slides: Think Strategically and Get Jobs - H1B Visa Analysis" src="https://docs.google.com/presentation/d/e/2PACX-1vQR_hrMRbhVNpoudmrkJRcPi3lTcSG0g1lYYnMOElPjTcrC_y1Bxk16DdwxUCLruMuoQEPX0n04Zc8k/embed?start=false&loop=false&delayms=3000" frameborder="0" width="700" height="423" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
 
 *Hint: Project GitHub page: [H1B-visas-analysis](https://github.com/waittim/H1B-visas-analysis)*
 

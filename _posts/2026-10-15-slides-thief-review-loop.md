@@ -5,7 +5,7 @@ subtitle:   "Slides Thief Design Notes"
 date:       2026-10-15
 updated:    2026-10-15
 author:     Zekun Wang
-description: "How Slides Thief 3.0 turns uncertain detections into an actionable review queue with explicit reasons, export boundaries, recoverable state, and batch geometry reuse."
+description: "How Slides Thief 3.0 turns uncertain detections into a review queue: clear reasons, safe export boundaries, recoverable state, and batch geometry reuse."
 image: /img/headers/2026-10-15-slides-thief-review-loop.jpg
 series: Slides Thief Series
 series_nav_title: Review Loop

@@ -205,7 +205,7 @@ Manifest routing answers a fundamentally different question: what context is str
 |---|---|---|
 | Primary domain | Unstructured document discovery & corpus search | Governed architectural decisions & project constraints |
 | Query paradigm | Probabilistic fuzzy similarity (cosine distance) | Deterministic task category mapping (`manifest.md`) |
-| Edge-case failure | Negations and short constraints drop below top-$k$ | Omissions are explicit and auditable via diagnostics |
+| Edge-case failure | Negations and short constraints drop below top-k | Omissions are explicit and auditable via diagnostics |
 | Infrastructure | Vector database, embedding models, index sync | Plain Markdown files checked directly into Git |
 | Governance | Opaque similarity score thresholds | Git commits, branch review, and line-level diffs |
 
@@ -216,7 +216,7 @@ Curated project memory is usually small, sharp, and binary: ten confirmed decisi
 Using vector similarity to retrieve project invariants breaks down in three practical ways:
 
 1. **Short negations lose to affirmative descriptions:** A short constraint like *"Never introduce SQLite for session storage"* has very low embedding similarity to a prompt like *"Design a persistent session store with fast lookups."* In practice, embedding models often assign higher cosine similarity to paragraphs explaining how SQLite works than to a short rule forbidding it.
-2. **Fixed top-$k$ cutoffs silently drop policy:** If your retrieval pipeline takes the top 5 chunks, an active constraint ranked 6th because of a lower similarity score simply disappears. The agent violates the project rule not because it reasoned poorly, but because the retrieval step treated a hard rule as a loose suggestion.
+2. **Fixed top-k cutoffs silently drop policy:** If your retrieval pipeline takes the top 5 chunks, an active constraint ranked 6th because of a lower similarity score simply disappears. The agent violates the project rule not because it reasoned poorly, but because the retrieval step treated a hard rule as a loose suggestion.
 3. **Failures are hard to debug:** When an agent proposes a forbidden design, you cannot easily explain to a teammate why an embedding score landed at 0.72 instead of 0.75 without inspecting vector drift. With manifest routing, file inclusion is deterministic, committed to Git, and visible in a pull request.
 
 This does not mean semantic search has no place in developer tooling. Search discovers candidate text across an unfamiliar codebase, while deterministic routing declares strictly required context across known project boundaries. Inside a codebase where continuity and invariants matter, deterministic routing gives coding agents the predictability they actually need.
@@ -309,7 +309,7 @@ Storage is the full set of durable project knowledge. Context is the smaller sub
 
 ## Related
 
-- [Designing the Review Loop in Slides Thief](https://www.zekun.blog/2026/10/15/slides-thief-review-loop/index.md): How Slides Thief 3.0 turns uncertain detections into an actionable review queue with explicit reasons, export boundaries, recoverable state, and batch geometry reuse.
+- [Designing the Review Loop in Slides Thief](https://www.zekun.blog/2026/10/15/slides-thief-review-loop/index.md): How Slides Thief 3.0 turns uncertain detections into a review queue: clear reasons, safe export boundaries, recoverable state, and batch geometry reuse.
 - [Slides Thief 2.0: From Rectangle Heuristics to Evidence-Aware Review](https://www.zekun.blog/2026/08/01/slides-thief-2-detection/index.md): How Slides Thief 2.0 combines multiple detectors, candidate scoring, local refinement, and batch geometry for more reliable browser-local correction.
 - [WearMask - Face Mask Detection Project Details](https://www.zekun.blog/2020/12/01/mask-detection-report/index.md): Project details behind WearMask, a low-cost local face mask detection setup for small businesses and public spaces.
 
