@@ -74,5 +74,6 @@ Each link below is the Markdown version of a page. The human page is the same pa
 - [LinkedIn](https://www.linkedin.com/in/zekun-wang/)
 - [MemoryCustodian](https://github.com/waittim/MemoryCustodian)
 - [Slides Thief](https://slidesthief.com/)
+- [WearMask](https://facemask-detection.com/)
 - [Search index](https://www.zekun.blog/search.json): First 400 words of each post, plus canonical and Markdown URLs
 - [Sitemap](https://www.zekun.blog/sitemap.xml): HTML URLs for search engines
