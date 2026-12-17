@@ -153,7 +153,7 @@ never_top10_year %>%
   labs(x="\nYear", y="Ratio of Never-Top10\n")
 ```
 
-![Bar chart of the share of charting songs that never reached the Top 10, by year](https://i.postimg.cc/0j7gsVWT/unnamed-chunk-7-1.png)
+![Bar chart of the share of charting songs that never reached the Top 10, by year]({{ "/img/posts/2020-02-15-song-analysis/never-top10-ratio.webp" | relative_url }}){: width="672" height="480" loading="lazy"}
 
 #### What were the top 10 songs of the decade 2000-2009?
 
@@ -412,7 +412,7 @@ df_sentiments_filtered %>%
   labs(x = "\nSentiments", y="number\n")
 ```
 
-![Bar chart of song title words by sentiment category](https://i.postimg.cc/hPqWrqhc/unnamed-chunk-19-1.png)
+![Bar chart of song title words by sentiment category]({{ "/img/posts/2020-02-15-song-analysis/title-word-sentiment.webp" | relative_url }}){: width="672" height="480" loading="lazy"}
 
 And we can also calculate the percentage of positive words in the
 words that have sentiments.
@@ -560,7 +560,7 @@ df %>%
   scale_fill_brewer(palette = "Paired")
 ```
 
-![Pie chart of #1 songs by solo men, solo women and groups, 2000-2009](https://i.postimg.cc/fWdQmbz8/unnamed-chunk-27-1.png)
+![Pie chart of #1 songs by solo men, solo women and groups, 2000-2009]({{ "/img/posts/2020-02-15-song-analysis/number-one-artist-type.webp" | relative_url }}){: width="672" height="480" loading="lazy"}
 
 #### Solo men, solo women, groups for the decade 2000-2009 - design a graphic that shows the distribution of songs hitting the Top 10
 
@@ -599,7 +599,7 @@ df %>%
   scale_fill_brewer(palette = "Paired")
 ```
 
-![Pie chart of Top 10 songs by solo men, solo women and groups, 2000-2009](https://i.postimg.cc/ncY8SwQ7/unnamed-chunk-29-1.png)
+![Pie chart of Top 10 songs by solo men, solo women and groups, 2000-2009]({{ "/img/posts/2020-02-15-song-analysis/top10-artist-type.webp" | relative_url }}){: width="672" height="480" loading="lazy"}
 
 #### What song spent the most time on the charts in the decade 2000-2009?
 
@@ -638,7 +638,7 @@ df %>%
   labs(x="\nWeeks at Top 1", y="Weeks at Top 50\n")
 ```
 
-![Scatter plot of weeks at #1 against weeks in the Top 50, with a smoothed trend](https://i.postimg.cc/7ZxFFMgR/unnamed-chunk-32-1.png)
+![Scatter plot of weeks at #1 against weeks in the Top 50, with a smoothed trend]({{ "/img/posts/2020-02-15-song-analysis/weeks-top1-vs-top50.webp" | relative_url }}){: width="672" height="480" loading="lazy"}
 
 
 *Hint: Project GitHub page: [Cashbox-Magazine-song-records-Analysis](https://github.com/waittim/Cashbox-Magazine-song-records-Analysis)*
