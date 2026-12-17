@@ -18,6 +18,9 @@ module Jekyll
     # nothing in Markdown, so twins get a plain link to the video instead.
     YOUTUBE_INCLUDE = /\{%-?\s*include\s+youtube\.html\s+(.*?)\s*-?%\}/m.freeze
     INCLUDE_PARAM = /(\w+)="([^"]*)"/.freeze
+    # ![alt](src){: width="..." height="..."} or {: .chart-invert }: kramdown attribute
+    # lists after an image only style the HTML, so twins drop them.
+    IMAGE_ATTRIBUTES = /(?<=\))\{:[^}\n]*\}/.freeze
 
     def generate(site)
       documents = {
@@ -190,6 +193,10 @@ module Jekyll
 
     def post_markdown(site, post)
       body = expand_youtube_includes(expand_relative_urls(site, post.content.to_s.dup))
+      body = body.gsub(IMAGE_ATTRIBUTES, "")
+      if body.include?("{:")
+        raise "Unhandled kramdown attribute list in #{post.relative_path}"
+      end
       if body.include?("relative_url")
         raise "Unresolved relative_url in #{post.relative_path}"
       end

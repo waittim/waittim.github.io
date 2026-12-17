@@ -50,7 +50,7 @@ Atomic replacement guarantees that step 1 does not leave half a Markdown file be
 
 Earlier MemoryCustodian releases already had mutation plans and atomic target replacement. Protocol 0.8 adds an operation-level record around those writes. Any mutation that can change more than one managed target is executed through the shared transaction engine, including initialization and repair, enable/link, add and promotion, compaction, forget and purge, Subject and reconciliation governance, staged migration, schema conversion, and local reset.
 
-![Transaction lifecycle and recovery in Protocol 0.8]({{ "/img/posts/2026-10-01-memory-custodian-crash-recovery/transaction-lifecycle-and-recovery.svg" | relative_url }})
+![Transaction lifecycle and recovery in Protocol 0.8]({{ "/img/posts/2026-10-01-memory-custodian-crash-recovery/transaction-lifecycle-and-recovery.svg" | relative_url }}){: width="1024" height="768"}
 
 *Figure 1. Protocol 0.8 records multi-file mutations in private repo-external state. Interrupted transactions can be completed or rolled back only while the recorded recovery conditions still hold.*
 
@@ -170,7 +170,7 @@ Protocol migration is one of the clearest cases where a single implicit rewrite 
 
 v0.12.0 splits that process into three separately confirmed stages.
 
-![Staged migration to Protocol 0.8]({{ "/img/posts/2026-10-01-memory-custodian-crash-recovery/staged-migration-protocol-0-8.svg" | relative_url }})
+![Staged migration to Protocol 0.8]({{ "/img/posts/2026-10-01-memory-custodian-crash-recovery/staged-migration-protocol-0-8.svg" | relative_url }}){: width="1024" height="768"}
 
 *Figure 2. Migration keeps source capture, semantic canonicalization, and the final protocol authority change as separate confirmed stages. Bound local overlays participate in the same schema transition.*
 

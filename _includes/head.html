@@ -15,6 +15,16 @@
     {% endif %}
     {% assign page_description = page.description | default: page.subtitle | default: page.excerpt | default: site.description | strip_html | normalize_whitespace | truncate: 160 %}
     {% assign page_title = page.title | default: site.SEOTitle %}
+    {% if paginator and paginator.page > 1 %}
+      {% assign page_title = site.title | append: " - Page " | append: paginator.page %}
+      {% assign page_description = "Page " | append: paginator.page | append: " of the post archive. " | append: page_description | truncate: 160 %}
+    {% endif %}
+    {% comment %} Search results show about 60-70 characters, so long titles drop the site name. {% endcomment %}
+    {% assign document_title = page_title %}
+    {% if page.title %}
+      {% assign title_with_site = page.title | append: " | " | append: site.title %}
+      {% if title_with_site.size <= 70 %}{% assign document_title = title_with_site %}{% endif %}
+    {% endif %}
     {% assign social_image = page.image | default: page.header-img | default: site.default_image %}
     <meta name="description" content="{{ page_description | escape }}">
     <meta name="keywords"  content="{{ site.keyword | escape }}">
@@ -22,7 +32,7 @@
     <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
     <meta name="theme-color" content="#121416" media="(prefers-color-scheme: dark)">
     
-    <title>{% if page.title %}{{ page.title | escape }} | {{ site.title | escape }}{% else %}{{ site.SEOTitle | escape }}{% endif %}</title>
+    <title>{{ document_title | escape }}</title>
 
     <!-- Favicon -->
     <link rel="shortcut icon" href="{{ "/img/ui/favicon.ico" | relative_url }}">
@@ -38,7 +48,13 @@
       Keep this condition in step with the pages that include intro-header.html.
     {% endcomment %}
     {% if page.layout == 'post' or page.layout == 'page' or page.url == '/tags/' or page.url == '/search/' or page.url == '/404.html' %}
-    <link rel="preload" as="image" href="{{ page.header-img | default: site.header-img | prepend: "/" | relative_url }}" fetchpriority="high">
+    {% include hero-image.html %}
+    {% if hero_image_sm != "" %}
+    <link rel="preload" as="image" href="{{ hero_image_sm }}" media="(max-width: 767px)" fetchpriority="high">
+    <link rel="preload" as="image" href="{{ hero_image }}" media="(min-width: 768px)" fetchpriority="high">
+    {% else %}
+    <link rel="preload" as="image" href="{{ hero_image }}" fetchpriority="high">
+    {% endif %}
     {% endif %}
     <link rel="describedby" type="text/markdown" href="{{ '/llms.txt' | absolute_url }}" title="LLM index">
     {% if page.layout == 'post' or page.url == '/' or page.url == '/about/' or page.url == '/tags/' or page.url == '/search/' %}
@@ -182,8 +198,10 @@
     <!-- Custom CSS -->
     <link rel="stylesheet" href="{{ "/css/hux-blog.min.css" | relative_url }}?v={{ site.asset_version }}">
 
-    <!-- Pygments Github CSS -->
+    {% if page.layout == 'post' %}
+    <!-- Pygments Github CSS: only posts have code blocks -->
     <link rel="stylesheet" href="{{ "/css/syntax.css" | relative_url }}?v={{ site.asset_version }}">
+    {% endif %}
 
     <!-- System light/dark theme overrides (must load last) -->
     <link rel="stylesheet" href="{{ "/css/theme.min.css" | relative_url }}?v={{ site.asset_version }}">

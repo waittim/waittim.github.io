@@ -20,7 +20,7 @@ tags:
 ---
 
 
-# Background
+## Background
 
 >Roulette is a casino game named after the French word meaning little wheel. In the game, players may choose to place bets on either a single number, various groupings of numbers, the colors red or black, whether the number is odd or even, or if the numbers are high (19–36) or low (1–18).
 *From [Wikipedia-Roulette](https://en.wikipedia.org/wiki/Roulette)*
@@ -58,9 +58,9 @@ plays | integer | the number of plays executed
 previous_wager | number | the wager in the previous play (0 at first play)
 previous_win | TRUE/FALSE | indicator of whether the previous play was a win (TRUE at first play)
 
-# Function Setup
+## Function Setup
 
-## One Play
+### One Play
 
 To use the `%>%` pipe in the code, we need to import the package first.
 ```r
@@ -104,7 +104,7 @@ stop_play <- function(state){
 }
 ```
 
-## Multiple Plays
+### Multiple Plays
 
 Next, we simulate the game under these rules as a series of plays. The function returns a budget vector that records the balance after each play.
 ```r
@@ -149,7 +149,7 @@ get_last <- function(x) x[length(x)]
 get_series <- function(x) x
 ```
 
-# Simulation
+## Simulation
 
 To understand the overall behavior, we need to repeat the process many times and examine the distribution and other characteristics of the results.
 ```r
@@ -169,7 +169,7 @@ mean(walk_out_money > 200)
 mean(walk_out_money - 200)
 ```
 
-# Compare
+## Compare
 
 This graph shows how the budget changes during one series.
 ```r
@@ -197,7 +197,7 @@ W | number | the budget threshold for stopping successfully
 L | number | the maximum number of plays
 M | number | the casino wager limit
 
-## Change the budget
+### Change the budget
 
 When B changes, what is the mean earnings?
 ```r
@@ -213,7 +213,7 @@ plot(earning_series,xlab="Budget",ylab="mean earnings rate", main="How does budg
 ```
 <img src="{{ "/img/posts/2019-08-26-roulette-simulation/budget-influence.png" | relative_url }}" alt="Mean earnings rate as budget changes" width="1258" height="748" loading="lazy" decoding="async">
 
-## Change the budget threshold for stopping successfully
+### Change the budget threshold for stopping successfully
 
 When W changes, what is the mean earnings?
 ```r
@@ -229,7 +229,7 @@ plot(earning_series,xlab="successfully stopping threshold",ylab="mean earnings",
 ```
 <img src="{{ "/img/posts/2019-08-26-roulette-simulation/threshold-influence.png" | relative_url }}" alt="Mean earnings as the successful stopping threshold changes" width="1258" height="748" loading="lazy" decoding="async">
 
-## Change the maximum number of plays
+### Change the maximum number of plays
 
 When L changes, what is the mean earnings?
 ```r
@@ -245,7 +245,7 @@ plot(earning_series,xlab="maximum number of plays",ylab="mean earnings", main="H
 ```
 <img src="{{ "/img/posts/2019-08-26-roulette-simulation/plays-influence.png" | relative_url }}" alt="Mean earnings as the maximum number of plays changes" width="1258" height="748" loading="lazy" decoding="async">
 
-## Change the casino wager limit
+### Change the casino wager limit
 
 When M changes, what is the mean earnings?
 ```r
@@ -261,7 +261,7 @@ plot(earning_series,xlab="casino wager limit",ylab="mean earnings", main="How do
 ```
 <img src="{{ "/img/posts/2019-08-26-roulette-simulation/wager-limit-influence.png" | relative_url }}" alt="Mean earnings as the casino wager limit changes" width="1258" height="748" loading="lazy" decoding="async">
 
-## Play times
+### Play times
 
 Next, we can save the number of plays before the player walks out, then examine its characteristics.
 ```r

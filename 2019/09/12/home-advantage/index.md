@@ -10,7 +10,7 @@ Probability and Statistical Inference - 04
 - Tags: Statistics, Simulation, R
 - Series: Probability and Statistical Inference, part 4 of 9
 
-# Introduction
+## Introduction
 
 > In team sports, the term home advantage – also called home ground, home field, home-field advantage, home court, home-court advantage, defender's advantage or home-ice advantage – describes the benefit that the home team is said to gain over the visiting team. This benefit has been attributed to psychological effects supporting fans have on the competitors or referees; to psychological or physiological advantages of playing near home in familiar situations; to the disadvantages away teams suffer from changing time zones or climates, or from the rigors of travel; ... In baseball, in particular, the difference may also be the result of the home team having been assembled to take advantage of the idiosyncrasies of the home ballpark, such as the distances to the outfield walls; most other sports are played in standardized venues.
 *From [Wikipedia - Home advantage](https://en.wikipedia.org/wiki/Home_advantage)*
@@ -58,8 +58,8 @@ library(data.table)
 
 Now let's look at the questions.
 
-# Questions
-## 1. Compute analytically the probability that the Braves win the World Series when the sequence of game locations is {NYC, NYC, ATL, ATL, ATL, NYC, NYC}. Calculate the probability with and without home-field advantage when *P<sub>B</sub> = 0.55*. What is the difference in probabilities?
+## Questions
+### 1. Compute analytically the probability that the Braves win the World Series when the sequence of game locations is {NYC, NYC, ATL, ATL, ATL, NYC, NYC}. Calculate the probability with and without home-field advantage when *P<sub>B</sub> = 0.55*. What is the difference in probabilities?
 
 First, load the *.csv* file that contains the possible outcomes we need to calculate. This represents the data we will generate later.
 ```r
@@ -126,7 +126,7 @@ The probability is given by `p_nohome`. When home-field advantage exists, the pr
 
 
 
-## 2. Calculate the same probabilities as the previous question by simulation.
+### 2. Calculate the same probabilities as the previous question by simulation.
 
 In this part, we will use simulation to test the probability.
 
@@ -165,7 +165,7 @@ mean_sml_nh
 
 
 
-## 3. What is the absolute and relative error for your simulation in the previous question?
+### 3. What is the absolute and relative error for your simulation in the previous question?
 
 With simulation estimate $\hat{p}$ and analytical value $p$,
 
@@ -194,7 +194,7 @@ Therefore, given no home-field advantage the absolute error is `abs_error_nh`. T
 
 
 
-## Bonus 1. Does the difference in probabilities (with vs without home-field advantage) depend on *P<sub>B</sub>*?
+### Bonus 1. Does the difference in probabilities (with vs without home-field advantage) depend on *P<sub>B</sub>*?
 
 The process is similar to the answer to question 1.
 
@@ -259,7 +259,7 @@ Unfortunately, none of the listed functions can fit the graph well.
 
 
 
-## Bonus 2. Does the difference in probabilities (with vs without home-field advantage) depend on the advantage factor? (The advantage factor in PBH and PBA is the 1.1 multiplier that results in a 10% increase for the home team.)
+### Bonus 2. Does the difference in probabilities (with vs without home-field advantage) depend on the advantage factor? (The advantage factor in PBH and PBA is the 1.1 multiplier that results in a 10% increase for the home team.)
 
 In this question, the process is similar to Bonus 1. We only need to change the sequence values from *P<sub>B</sub>* to the home-field advantage factor and set *P<sub>B</sub>* as a constant (0.55). Therefore, we will use *ha_list* to save the sequence.
 ```r

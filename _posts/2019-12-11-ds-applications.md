@@ -13,18 +13,18 @@ tags:
     - Data Science
     - Talk
 ---
-# Slides
+## Slides
 <iframe title="Slides: As data scientists, what should we do?" src="https://docs.google.com/presentation/d/e/2PACX-1vTr02Z5Zn7lGTvEo2Jz5P0ADkz76YFfvNOnQUXeQiHwZ5CrpOJhR2fL8avHvWIIcQtWGTb6wOTmLNRS/embed?start=false&loop=true&delayms=15000" frameborder="0" width="700" height="423" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
 
 
-# Summary
+## Summary
 
 Three major parts of data science work:
 - Use **EXPLORATION** to turn the unknown into the known.
 - Use **INFERENCE** to help find something new from the old.
 - Use **PREDICTION** to make better decisions.
 
-# Scene Setting
+## Scene Setting
 
 > Imagine a scenario in which our manager asks us to make suggestions for the launch of a new product, and all we have is a dataset containing historical information about this type of product.
 >
@@ -38,23 +38,23 @@ Overall, we can divide it into three parts:
 02. INFERENCE
 03. PREDICTION
 
-# Concepts & Connections
+## Concepts & Connections
 
-#### 01 Exploration
+##### 01 Exploration
 
 This is often done through **visualization**. Use visual exploration to understand what is in a dataset and what characteristics the data has.
 
 Identify potential relationships or insights hidden in the data that can support **inference** and **prediction**.
 
-#### 02 Inference
+##### 02 Inference
 
 Use data analysis to infer the properties of a dataset. These properties give the analyst a more accurate understanding of the data and provide a theoretical basis for **prediction**.
 
-#### 03 Prediction
+##### 03 Prediction
 
 Based on **exploration** and **inference** results, prediction encompasses a variety of techniques from data mining, predictive modeling, and machine learning that analyze current and historical facts to make predictions about unknown events.
 
-# 01 Exploration (Visualization)
+## 01 Exploration (Visualization)
 
 It is difficult for humans to process large numbers quickly, especially if the numbers are not ordered. It is even harder to quickly calculate proportional relationships among numbers or understand information within groups under certain conditions.
 
@@ -74,7 +74,7 @@ The process of exploration and visualization can help us **turn the unknown into
 >
 > -- Yorgos Askilidis (Senior Data Scientist, Instagram)
 
-# 02 Inference
+## 02 Inference
 Due to collection costs, storage costs, or historical reasons, we cannot always have a dataset that contains everything we may need. In actual data analysis, we may need to discuss information that is not directly included in the dataset. **Visualization can only show information directly represented** in the data, but for information that is not directly displayed, we need to use inference-related theory to make inferences based on existing information.
 
 > For the product data example, we can only see the historical values of each product's variables, but those values do not directly tell us which products are successful. We need to infer and judge the success of a product based on sales volume, cost, profit margin, capital turnover cycle, and the stability of the production process itself.
@@ -91,7 +91,7 @@ The significance of inference is that it extracts new information from what is a
 >
 > -- Josh Denny (Professor of Biomedical Informatics and Medicine, Vanderbilt University)
 
-# 03 Prediction
+## 03 Prediction
 
 The information obtained through visualization and inference is based on existing data, and existing data is usually a description of what happened before.
 
@@ -113,7 +113,7 @@ The value of prediction lies in reducing the cost of trial and error and **makin
 >
 > -- Betsy Barton (Director of Data Science, Walmart In-Home Delivery)
 
-# Epicycle
+## Epicycle
 
 Of course, **this process may be performed more than once**. We may need to process the same dataset multiple times, then reflect and summarize after each round while considering what can be implemented next.
 
@@ -121,7 +121,7 @@ Of course, **this process may be performed more than once**. We may need to proc
 
 In a broad sense, this process also belongs to some kind of epicycle. These parts do not appear in a purely linear sequence, but exist in a **repeatable and mutually affecting relationship**. They constantly promote each other and ultimately form a successful project.
 
-# Conclusions
+## Conclusions
 
 To achieve the goal more efficiently and successfully, we should first **determine what type of work we need to do**. Do we want to understand the data, dig deeper based on existing information, or predict what has not happened based on existing data?
 

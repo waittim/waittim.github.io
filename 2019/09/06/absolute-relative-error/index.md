@@ -17,7 +17,7 @@ Absolute error and relative error are calculated in slightly different ways, but
 *From [Statistics How To](https://www.statisticshowto.datasciencecentral.com/relative-error/)*
 
 
-## Absolute Error
+### Absolute Error
 
 Let $\hat{p}$ be the sample proportion from a $\mathrm{Binomial}(n,p)$ draw, and let $p$ be the true probability. Absolute error is
 
@@ -80,7 +80,7 @@ text(1,T[1,],lname_p,pos=2,cex=0.6)
 
 Absolute error is the absolute difference between the observed value and the expected value. In this simulation, we calculate the absolute error 10,000 times and take its mean for each setting. After transforming the y-axis to log_10, it is clear that x and y have a linear relationship. The larger p is, the larger the absolute error becomes.
 
-# Relative Error
+## Relative Error
 
 Relative error scales absolute error by the true probability $p$:
 

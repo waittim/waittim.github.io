@@ -19,7 +19,7 @@ tags:
 
 
 
-# Situation Description
+## Situation Description
 
 This time, I will perform a $2 \times 4 \times 2$ factorial simulation study to compare the coverage probability of various methods of calculating **$90\%$** confidence intervals. For a CI $[\ell,u]$ and true parameter $\theta_0$,
 
@@ -44,9 +44,9 @@ Other settings in the experiment that will not change are:
 -   Sample size, $N = 201$
 -   *Outside the loop* estimation
 
-# Define functions
+## Define functions
 
-## Data generation function
+### Data generation function
 
 Set up a data-generation function that can generate data from either a normal distribution or a gamma distribution. The distribution is defined by the parameter “dist”. The default parameters of the gamma distribution are shape=1.4 and scale=3.
 
@@ -61,7 +61,7 @@ generate_data <- function(N, dist, sh=1.4, sc=3){
 ```
 
 
-## Confidence interval estimation function
+### Confidence interval estimation function
 
 Then define the function for calculating the confidence interval. It can estimate the distribution by the method of moments with a normal distribution, the method of moments with a gamma distribution, kernel density estimation, or bootstrap. At the same time, the function can use the function defined by “par.int” to calculate the parameter we want. The details are introduced in the chunk.
 
@@ -183,7 +183,7 @@ estimate.ci <- function(data, mod, par.int, R=10, smoo=0.3){
 }
 ```
 
-## Target capture function
+### Target capture function
 
 Create a function to determine whether the confidence interval matches the requirement. When the result is TRUE, return 1.
 ```r
@@ -193,9 +193,9 @@ capture_par <- function(ci, true.par){
 ```
 
 
-# Simulation
+## Simulation
 
-## Calculation Preparation
+### Calculation Preparation
 
 Now we can set the sample size N to 201. When using the gamma distribution, we use shape 1.4 and scale 3.
 ```r
@@ -223,7 +223,7 @@ Add a new column to store the target values.
 simsettings$truth <- c(true.norm.med, true.gamma.med, true.norm.med, true.gamma.med, true.norm.med, true.gamma.med, true.norm.med, true.gamma.med, true.norm.min, true.gamma.min, true.norm.min, true.gamma.min, true.norm.min, true.gamma.min, true.norm.min, true.gamma.min)
 ```
 
-## Calculation
+### Calculation
 
 Based on the "simsettings" table, calculate the coverage probabilities and store them in the table.
 ```r
@@ -245,7 +245,7 @@ for(k in c(1:2,4:10,12:16)){
 ```
 
 
-# Conclusion
+## Conclusion
 
 Show the result table.
 ```r

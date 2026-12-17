@@ -86,7 +86,7 @@ Photograph → Detect source boundary → Rectify source format → Center into 
 
 Supported source formats include 16:9, 4:3, 16:10, A4, Letter, and custom aspect ratios. The selected source ratio guides boundary candidate evaluation across a batch, while the output PDF layout remains an independent parameter with automatic margin filling. This unified pipeline handles presentation slides and paper documents identically without geometric distortion.
 
-![Source geometry remains separate from PDF layout]({{ "/img/posts/2026-08-01-slides-thief-2-detection/slides-thief-figure-1-source-vs-pdf.svg" | relative_url }})
+![Source geometry remains separate from PDF layout]({{ "/img/posts/2026-08-01-slides-thief-2-detection/slides-thief-figure-1-source-vs-pdf.svg" | relative_url }}){: width="1600" height="950"}
 
 *Figure 1: Slides Thief detects and rectifies the source geometry before placing the corrected result into the independently selected PDF layout.*
 
@@ -142,7 +142,7 @@ The resulting lines are grouped into two dominant direction families. Opposing l
 
 The methods solve different parts of the problem. Reliability comes from comparing them under the same rules.
 
-![Four parallel detector views of the same real presentation photograph]({{ "/img/posts/2026-08-01-slides-thief-2-detection/slides-thief-figure-2-detector-comparison.svg" | relative_url }})
+![Four parallel detector views of the same real presentation photograph]({{ "/img/posts/2026-08-01-slides-thief-2-detection/slides-thief-figure-2-detector-comparison.svg" | relative_url }}){: width="1600" height="1490"}
 
 *Figure 2: Different detectors can explain the same photograph differently. Slides Thief keeps these hypotheses separate until they can be compared using shared visual, geometric, and confidence evidence.*
 
@@ -240,7 +240,7 @@ If several photos were taken from the same seat, slide content may change comple
 
 Version 2.0 uses a two-pass process. First, every image is analyzed independently. Reliable results are normalized by image size and grouped into low-variance camera-position clusters. In the second pass, uncertain pages can receive the cluster geometry as another candidate. That candidate is mapped into the current photograph, refined against its actual edge evidence, and compared with the independent results. The prior is never accepted blindly—the photograph must still provide supporting edge evidence.
 
-![Reliable batch anchors form a median geometry prior that is refined on an uncertain page]({{ "/img/posts/2026-08-01-slides-thief-2-detection/slides-thief-figure-3-batch-prior.svg" | relative_url }})
+![Reliable batch anchors form a median geometry prior that is refined on an uncertain page]({{ "/img/posts/2026-08-01-slides-thief-2-detection/slides-thief-figure-3-batch-prior.svg" | relative_url }}){: width="1520" height="1080"}
 
 *Figure 3: Reliable batch anchors form a median geometry prior, which is mapped to an uncertain page and refined against that page's own edge evidence.*
 

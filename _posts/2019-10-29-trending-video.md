@@ -59,7 +59,7 @@ A trending video can be identified by three major measures:
 
 Likes | Views | Comments
 --- | --- | ---
-![Distributions of likes and dislikes for trending YouTube videos, log scale]({{ "/img/posts/2019-10-29-trending-video/1.png" | relative_url }} "dislikes & likes") | ![Distribution of views for trending YouTube videos]({{ "/img/posts/2019-10-29-trending-video/2.png" | relative_url }} "views") | ![Distribution of comment counts for trending YouTube videos]({{ "/img/posts/2019-10-29-trending-video/3.png" | relative_url }} "comments")
+![Distributions of likes and dislikes for trending YouTube videos, log scale]({{ "/img/posts/2019-10-29-trending-video/1.png" | relative_url }} "dislikes & likes"){: width="514" height="252"} | ![Distribution of views for trending YouTube videos]({{ "/img/posts/2019-10-29-trending-video/2.png" | relative_url }} "views"){: width="531" height="258"} | ![Distribution of comment counts for trending YouTube videos]({{ "/img/posts/2019-10-29-trending-video/3.png" | relative_url }} "comments"){: width="525" height="243"}
 
 Upon looking at the distribution of likes, dislikes, views, and comments of the trending YouTube videos, we can see that most trending YouTube videos have a total of:
 1. **1,000,000** views
@@ -72,7 +72,7 @@ We will be looking at the number of videos being posted and the number of views 
 
 #### Best month
 
-![Trending YouTube video views compared with videos posted, by month]({{ "/img/posts/2019-10-29-trending-video/4.png" | relative_url }} "best month")
+![Trending YouTube video views compared with videos posted, by month]({{ "/img/posts/2019-10-29-trending-video/4.png" | relative_url }} "best month"){: width="999" height="712"}
 
 The **lowest** number of trending videos is posted in the months of **June** to **October**.
 
@@ -82,7 +82,7 @@ The best time to post a video would be **April** and **May**, as they show the *
 
 #### Best day of the week
 
-![Trending YouTube video views by day of the week posted]({{ "/img/posts/2019-10-29-trending-video/5.png" | relative_url }} "Best day of the week")
+![Trending YouTube video views by day of the week posted]({{ "/img/posts/2019-10-29-trending-video/5.png" | relative_url }} "Best day of the week"){: width="1041" height="693"}
 
 Most trending videos are posted from **Tuesday** through **Friday**. Thursday and Friday see the highest number of trending videos, with Friday showing the highest number of views.
 
@@ -92,8 +92,8 @@ However, there might be an extremely small chance that a video that you post on 
 
 #### Best time of day
 
-![Bar chart of trending YouTube videos by hour of day posted, peaking late morning]({{ "/img/posts/2019-10-29-trending-video/6.png" | relative_url }} "Best time of day 1")
-![Scatter plot of views for each trending YouTube video by hour of day posted]({{ "/img/posts/2019-10-29-trending-video/7.png" | relative_url }} "Best time of day 2")
+![Bar chart of trending YouTube videos by hour of day posted, peaking late morning]({{ "/img/posts/2019-10-29-trending-video/6.png" | relative_url }} "Best time of day 1"){: width="1079" height="645"}
+![Scatter plot of views for each trending YouTube video by hour of day posted]({{ "/img/posts/2019-10-29-trending-video/7.png" | relative_url }} "Best time of day 2"){: width="1093" height="647"}
 
 We see the highest number of trending videos being posted around **8AM to 5PM** with the peak time from **9AM to 1PM**. (CST)
 
@@ -108,7 +108,7 @@ The best time to post a video would be around **8AM to 11AM**. However, there is
 
 “Rows of description” are defined by the number of rows it takes to give the description of the video.
 
-![Trending YouTube video views by number of rows in the description]({{ "/img/posts/2019-10-29-trending-video/8.png" | relative_url }} "Rows of description")
+![Trending YouTube video views by number of rows in the description]({{ "/img/posts/2019-10-29-trending-video/8.png" | relative_url }} "Rows of description"){: width="851" height="800"}
 
 Most trending YouTube videos have **1 - 3 rows** of description only and videos with **1 row of description** see the highest number of views. Keeping a simple description of the video may be what attracts or loses a viewer.
 
@@ -116,7 +116,7 @@ However, we see a spike in the number of views at around 20 rows of description.
 
 #### Number of tags
 
-![Trending YouTube video views by number of tags]({{ "/img/posts/2019-10-29-trending-video/9.png" | relative_url }} "Number of tags")
+![Trending YouTube video views by number of tags]({{ "/img/posts/2019-10-29-trending-video/9.png" | relative_url }} "Number of tags"){: width="876" height="800"}
 
 There are a large number of trending videos with no tags, but they see a lower number of views. Videos with **3 to 20** tags see a higher number of views. Most people uploading videos choose to add tags within this range.
 
@@ -126,7 +126,7 @@ We can also see that adding more tags outside of this range resulted in a declin
 
 Number of Uppercase Letters | Length of Title  
 --- | ---
-![Trending YouTube video views by number of uppercase letters in the title]({{ "/img/posts/2019-10-29-trending-video/10.png" | relative_url }} "Number of Uppercase Letters") | ![Trending YouTube video views by title length]({{ "/img/posts/2019-10-29-trending-video/11.png" | relative_url }} "Length of Title")
+![Trending YouTube video views by number of uppercase letters in the title]({{ "/img/posts/2019-10-29-trending-video/10.png" | relative_url }} "Number of Uppercase Letters"){: width="537" height="568"} | ![Trending YouTube video views by title length]({{ "/img/posts/2019-10-29-trending-video/11.png" | relative_url }} "Length of Title"){: width="516" height="566"}
 
 The greatest number of views appeared on videos where the title had between **1 and 15** uppercase letters. Most uploaders chose to stay within this range.
 
@@ -136,7 +136,7 @@ The highest number of views appeared on videos where the title was less than **5
 
 #### Categorical analysis
 
-![Trending YouTube videos by category]({{ "/img/posts/2019-10-29-trending-video/12.png" | relative_url }} "Categorical analysis")
+![Trending YouTube videos by category]({{ "/img/posts/2019-10-29-trending-video/12.png" | relative_url }} "Categorical analysis"){: width="1118" height="725"}
 Categories of **Entertainment** and **Music** have the highest number of trending videos. However, Music has a higher number of views as compared to Entertainment.
 
 Film and animation has a lower number of trending videos compared with Entertainment but has comparable views.
@@ -147,7 +147,7 @@ If you are a **musician** or an **entertainer**, your videos are more likely to 
 
 If the L/D ratio is less than 1, more people disliked the video. If greater than 1, more people liked the video. If equal to 1, an equal number of people liked and disliked the video. A video is **controversial** when the L/D ratio is less than 1 or equal to 1.   
 
-![Likes-to-dislikes ratio of trending YouTube videos]({{ "/img/posts/2019-10-29-trending-video/13.png" | relative_url }} "Likes/Dislikes ratio")
+![Likes-to-dislikes ratio of trending YouTube videos]({{ "/img/posts/2019-10-29-trending-video/13.png" | relative_url }} "Likes/Dislikes ratio"){: width="999" height="610"}
 
 If L/D = **10-100** we see **the highest views**.
 
@@ -168,7 +168,7 @@ For this problem we can classify our videos into four distinct categories:
 3. **Highly Popular :** 100,000 < views < 1 Million
 4. **Hyper Popular :** views > 1 Million
 
-![Positive and negative sentiment shares by popularity group for trending YouTube videos]({{ "/img/posts/2019-10-29-trending-video/14.png" | relative_url }} "Sentiment Analysis 1")
+![Positive and negative sentiment shares by popularity group for trending YouTube videos]({{ "/img/posts/2019-10-29-trending-video/14.png" | relative_url }} "Sentiment Analysis 1"){: width="1133" height="700"}
 
 From this, we can see that very popular to hyper popular trending videos have positive sentiments in their descriptions, tags, and channel titles at around **70%**.
 
@@ -178,7 +178,7 @@ This is consistent with our analysis of Likes/Dislikes ratio. It shows that a vi
 
 ## Conclusions
 
-![]({{ "/img/posts/2019-10-29-trending-video/15.png" | relative_url }} "breakdown")
+![]({{ "/img/posts/2019-10-29-trending-video/15.png" | relative_url }} "breakdown"){: width="1280" height="548"}
 
 Knowing the components of a trending YouTube video can provide insight into what a trending video looks like and how to recognize it, but **human behavior is unpredictable** and there will always be outliers.
 

@@ -11,7 +11,7 @@ Exploration and visualization of COVID-19-related data
 
 **Note:** The content of this article is based on data collected by the project team of Professor [Ziqi Chen](http://faculty.csu.edu.cn/chenziqi/en/index.htm), [School of Mathematics and Statistics, Central South University](https://en.csu.edu.cn/Schools/schools2/Mathematics_and_Statistics.htm) (China). The data used for this analysis are not complete.
 
-# 10-import
+## 10-import
 
 Load the necessary packages.
 
@@ -47,7 +47,7 @@ data <- abroad_raw %>%
 ```
 
 
-# 20-exploratory-data-analysis
+## 20-exploratory-data-analysis
 
 ```r
 line <- data %>%

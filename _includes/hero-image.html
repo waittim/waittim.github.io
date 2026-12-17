@@ -1,0 +1,16 @@
+{%- comment -%}
+  Sets hero_image (and hero_image_sm, or "" when there is none) for intro-header.html
+  and the preload in head.html.
+  Every JPEG under img/headers/ has two WebP copies beside it: name.webp (at most 1920px wide)
+  and name-sm.webp (at most 1000px wide, for narrow screens). The JPEG stays the social preview image.
+{%- endcomment -%}
+{%- assign hero_source = page.header-img | default: site.header-img -%}
+{%- assign hero_image = hero_source | prepend: "/" | relative_url -%}
+{%- assign hero_image_sm = "" -%}
+{%- assign hero_ext = hero_source | split: "." | last | downcase -%}
+{%- if hero_source contains "img/headers/" and hero_ext != "webp" -%}
+  {%- assign hero_cut = hero_source.size | minus: hero_ext.size | minus: 1 -%}
+  {%- assign hero_base = hero_source | slice: 0, hero_cut | prepend: "/" | relative_url -%}
+  {%- assign hero_image = hero_base | append: ".webp" -%}
+  {%- assign hero_image_sm = hero_base | append: "-sm.webp" -%}
+{%- endif -%}

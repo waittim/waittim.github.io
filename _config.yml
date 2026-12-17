@@ -142,7 +142,7 @@ current_topics:
 
 
 # Cache-busting for local CSS/JS. Rewritten by npm run build:assets.
-asset_version: "20261015-06"
+asset_version: "20261216-01"
 
 
 # Project and other long links. Do not repeat profiles.

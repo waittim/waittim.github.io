@@ -14,13 +14,20 @@
 {% if intro_title == nil or intro_title == empty %}
     {% assign intro_title = site.title %}
 {% endif %}
-{% assign intro_image = page.header-img | default: site.header-img | prepend: "/" | relative_url %}
+{% include hero-image.html %}{% assign intro_image = hero_image %}
 {% if include.date %}
 <style type="text/css">
     header.intro-header{
         position: relative;
         background-image: url('{{ intro_image }}')
     }
+    {% if hero_image_sm != "" %}
+    @media (max-width: 767px) {
+        header.intro-header{
+            background-image: url('{{ hero_image_sm }}')
+        }
+    }
+    {% endif %}
 
     {% if include.header_mask %}
     header.intro-header .header-mask{

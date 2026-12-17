@@ -25,7 +25,7 @@ Due to copyright issues and confidentiality agreements, the dashboard is shown w
 2. Select the topics and questions you want to analyze in detail, and obtain key figures, visualization results, and time-series visualizations for a single question.
 3. Select topics and questions for cross-analysis to get visual results for cross-analysis.
 
-![Home screen of the LAPOP survey data dashboard built with Shiny]({{ "/img/posts/2020-02-19-lapop-dashboard/lapop-dashboard.webp" | relative_url }})
+![Home screen of the LAPOP survey data dashboard built with Shiny]({{ "/img/posts/2020-02-19-lapop-dashboard/lapop-dashboard.webp" | relative_url }}){: width="1800" height="1137"}
 
 **[Click here to open the dashboard](https://zekun.shinyapps.io/LAPOP-shiny-dashboard/)**
 

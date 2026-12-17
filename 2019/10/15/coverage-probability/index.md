@@ -10,7 +10,7 @@ Probability and Statistical Inference - 07
 - Tags: Statistics, Simulation, R
 - Series: Probability and Statistical Inference, part 6 of 9
 
-# Introduction
+## Introduction
 
 >In statistics, maximum likelihood estimation (MLE) is a method of estimating the parameters of a probability distribution by maximizing a likelihood function, so that under the assumed statistical model the observed data is most probable. The point in the parameter space that maximizes the likelihood function is called the maximum likelihood estimate. The logic of maximum likelihood is both intuitive and flexible, and as such the method has become a dominant means of statistical inference.
 *From [Wikipedia - Maximum likelihood estimation](https://en.wikipedia.org/wiki/Maximum_likelihood_estimation)*
@@ -43,7 +43,7 @@ library(stats4)
 library(tidyverse)
 ```
 
-# Step 1: Single sample
+## Step 1: Single sample
 **Generate a single sample from a standard normal distribution of size N = 201.**
 
 First, let’s set the sample size (N) to 201 and create a sample from a standard normal distribution.
@@ -79,7 +79,7 @@ sample1_sd <- coef(fit)[[2]]
 ```
 The estimated mean is `sample1_mean` and the estimated standard deviation is `sample1_sd`.
 
-# Step 2: Approximate median distribution
+## Step 2: Approximate median distribution
 **Approximate the sampling distribution of the median, conditional on the estimate of the distribution in the previous step.**
 
 In the previous step, we get a pair of estimated values for the mean and standard deviation. Based on these parameters, we can generate new distributions to simulate the original distribution.
@@ -95,7 +95,7 @@ for (i in seq_along(median_list)) {
 ```
 
 
-# Step 3: Calculate 95% CI
+## Step 3: Calculate 95% CI
 **Calculate a 95% confidence interval from the approximated sampling distribution.**
 
 For the median distribution we got in the previous step, we can use the *quantile()* function to get the 95% confidence interval.
@@ -105,7 +105,7 @@ sample1_quantile95
 ```
 
 
-# Step 4: Calculate coverage probability
+## Step 4: Calculate coverage probability
 **Now we will explain the concept of coverage probability and calculate it.**
 
 First, create a matrix to save the distributions we are going to generate. Each column is one distribution. Then use the method from the previous steps to generate all the distributions.
@@ -177,7 +177,7 @@ sum(quantile95_list[1,] > 0)
 
 ```
 
-# Step 5: Simulation visualization
+## Step 5: Simulation visualization
 **Perform the simulation.**
 
 To make the results more intuitive, we can use the *geom_linerange()* function in *ggplot* to draw the 95% confidence interval. We set the intervals that did not capture the true median of the original distribution, 0, as red lines.
@@ -199,7 +199,7 @@ ggplot(quantile95_df) +
 ```
 <img src="/img/posts/2019-10-15-coverage-probability/coverage-intervals.png" alt="Ninety-five percent confidence intervals for the median; rust intervals miss zero" width="1128" height="1420" loading="lazy" decoding="async">
 
-# Step 6: Future work
+## Step 6: Future work
 **How to change the simulation to learn more about the operating characteristics of the chosen method for constructing the 95% confidence interval.**
 
 I would choose larger sample sizes to test the process, for example by setting N to 5000 or 10000. I could also calculate other quantiles of the distributions to see whether there are any differences. After that, I might use distributions other than the standard normal distribution, such as gamma or beta distributions.

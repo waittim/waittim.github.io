@@ -12,21 +12,21 @@ Helping international data science students strategize their job search
 ![Think and Get Jobs: helping international data science students plan a job search with H1B visa data from 2014 to 2018](/img/posts/2019-12-12-h1b-analysis/0.webp)
 
 
-# H1B
+## H1B
 The H1B visa is a non-immigrant visa that allows companies in the US to hire graduate-level workers in specialty occupations that require theoretical or technical expertise in specialized fields.
 
-#### Requirements
+##### Requirements
 1. A bachelor's degree.
 2. A job offer from a company within the United States for a specialty position that matches your degree.
 
-#### Why is H1B Popular?
+##### Why is H1B Popular?
 1. For a company in the US, applying for H1B is generally quicker than applying for a US Green Card, so it is popular when companies want to bring in an employee for a longer period.
 2. H1B is open to nationals and citizens of any country, as opposed to other visa types that are only open to people from certain countries.
 3. H1B allows holders to stay for three years initially, and the stay can be easily extended for three additional years after the first term.
 4. H1B allows holders to move their status from one company to another and also allows its holders to work part-time and work for multiple employers at the same time.
 5. The main benefit of H1B that attracts a large volume of applicants is the fact that it is a dual-intent visa. This means that it allows its holders to seek permanent residency while under H1B nonimmigrant status.
 
-#### Caveats
+##### Caveats
 Despite having a lot of advantages, applying for the H1B comes with its own set of caveats or disadvantages.
 
 1. The biggest drawback of H1B is the fact that there is a limit on the number of petitions that are approved each year. Because of the large number of petitions each year, USCIS has chosen to have all petitions entered into a lottery. There is an annual general cap of 65,000, plus 20,000 petitions for applicants with a master’s degree or above.
@@ -34,17 +34,17 @@ This means there is a strong likelihood that for any given year, your petition w
 2. Because of the H1B lottery, the deadlines for the H1B applications are very inflexible.
 3. It is difficult to find an employer that would be willing to sponsor an employee for H1B, as the process can get expensive and is unreliable.
 
-#### H1B Historic Timeline
+##### H1B Historic Timeline
 ![Timeline](/img/posts/2019-12-12-h1b-analysis/1.png)
 The timeline of relevant events is listed above. Sources for this information include the New York Times and official government documents from USCIS (U.S. Citizenship and Immigration Services).
 
 
-# Exploration
+## Exploration
 
-#### Purpose
+##### Purpose
 The main purpose of our exploration was to examine trends in H1B visa applications and see how data-related jobs in the United States have changed over the past 5 years.
 
-#### Dataset
+##### Dataset
 To perform this analysis, we combined data sets of 5 different years from 2014 to 2018.
 ![Sample rows of the combined H1B dataset with case status, employer, prevailing wage, year and worksite](/img/posts/2019-12-12-h1b-analysis/2.png)
 ![More sample rows and columns from the combined H1B dataset](/img/posts/2019-12-12-h1b-analysis/3.png)
@@ -64,7 +64,7 @@ data_job_title | This will be used to classify the data-related job titles into 
 stem | This classifies the H1B application as STEM or non-STEM based on another dataset.
 soc_code | SOC is a federal statistical standard used by federal agencies to classify workers into occupational categories to collect, calculate, or disseminate data.
 
-#### Number of Applications Per State
+##### Number of Applications Per State
 
 We wanted to look at how the number of applications differed per state over the course of the last 5 years.
 Here we can see that the states of California, Texas, New York, Michigan, Georgia, Pennsylvania, Florida, and Illinois are the states with the highest number of applications. The number of applicants is seen to increase over time (from 2015 to 2017) for Washington, Virginia and North Carolina. States that have the lowest number of applicants are Montana, Wyoming and South Dakota.
@@ -72,7 +72,7 @@ Here we can see that the states of California, Texas, New York, Michigan, Georgi
 
 <iframe title="Interactive map of H1B applications per state" src="/gallery/h1b-map/" frameborder="0" width="700" height="435" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
 
-# STEM
+## STEM
 
 Instead of doing an overview of the full dataset, we thought it would be better to first filter by STEM (Science, Technology, Engineering, and Mathematics)-related jobs. We expected the majority of the applications to come from STEM, but confirmation was needed.
 
@@ -96,7 +96,7 @@ The gap between the median prevailing wages of STEM and non-STEM jobs has become
 
 It is visible from the density plot of the wage distribution of the year 2018 that the wages of the STEM jobs in 2018 are not only higher but the distribution is also tighter as compared to the distribution for the non-STEM jobs.
 
-#### Top Jobs In STEM in 2018
+##### Top Jobs In STEM in 2018
 
 What naturally followed after this was an analysis of what these STEM jobs were, to gain an understanding of why so many foreign students were attracted to them (Figure 5). Software developer and software engineer positions seem to be the top two jobs with the highest number of applications. This might be attributed to the tech boom of the last 5 years, which greatly increased the demand for software developers.
 
@@ -106,7 +106,7 @@ Following closely behind are business analyst and programmer analyst positions. 
 
 After recognizing the number of data-related jobs within the top 20 job titles in the last year, the next step was to break down what these data-related roles were and if we could combine them and/or break them down based on how complex we wanted our analysis to be.
 
-# Data-Related Job Trends
+## Data-Related Job Trends
 
 We created four categories of data-related jobs for this analysis. This categorization was based on the keywords in the job titles.
 
@@ -123,7 +123,7 @@ We combined machine learning and deep learning jobs into data science jobs, as t
 
 Two important things to notice here (Figure 6). Firstly, the total number of jobs for business analysts is much higher than the total number of jobs for other roles. There also seems to be a downward trend in the number of jobs for business analysts after 2016; however, the number of jobs within business analytics remains much higher than the number of jobs in any of the other categories in any of the years. Secondly, the number of jobs for data scientists, analysts and engineers is showing an upward trend. There appears to be a higher number of jobs for data analysts as compared to data scientists and data engineers. A reason for this is that the role of data scientists only emerged recently and the number of jobs available in the industry has just recently, in the past couple of years, started growing.
 
-#### Prevailing Wages Per Data-Related Job Category
+##### Prevailing Wages Per Data-Related Job Category
 
 ![Prevailing wages for data-related jobs in 2018](/img/posts/2019-12-12-h1b-analysis/9.png "Figure 7: Prevailing wages for data-related jobs in 2018")
 
@@ -137,11 +137,11 @@ To get a general trend of what was going on in the industry for data-related rol
 
 Infosys showed a very steep downward trend and also had the highest number of H1B applications in 2014, on a completely different scale compared with other similar companies (Fig. 9). This drew our attention because it was a highly abnormal trend, but upon deeper examination, it revealed a precautionary tale for foreign students trying to get jobs in the United States.
 
-#### Story Behind Infosys
+##### Story Behind Infosys
 
 In 2013, Infosys agreed to pay $34 million to settle allegations that it was involved in fraud and abuse of the immigration process in the United States. Infosys brought foreign nationals into the country on visa types that are not authorized for employment in the United States. This means that the company was involved in fraudulent activity. USCIS has been stricter on companies like Infosys, Wipro, and Tata because they have a history of trying to work around the system and abusing it to employ cheap labor. The denial rate for these companies has been extremely high and appears to have effectively reduced the total number of applications submitted through them over the course of the last 5 years.
 
-#### Top Tech Companies
+##### Top Tech Companies
 
 A natural assumption for someone entering the market as a data scientist would be that the top tech companies have the highest number of jobs for data-related roles. We examine the top tech giants below.
 ![Data related job trends in the top tech companies in the past 5 years](/img/posts/2019-12-12-h1b-analysis/12.png "Figure 10: Data related job trends in the top tech companies in the past 5 years")
@@ -159,7 +159,7 @@ All of the tech companies show an increasing trend in data-related roles. Howeve
 
 Another trend of interest is Amazon (Fig 11 (d)), which sees a decrease in the number of applications for data-related roles after 2017. This might be attributed to stricter H1B regulations implemented under Trump’s administration, and it could also be related to job titles not fully reflecting data science responsibilities.
 
-#### IBM
+##### IBM
 
 ![IBM trends for data-related roles - (a)IBM Spaghetti plot for all jobs](/img/posts/2019-12-12-h1b-analysis/17.png "Figure 12: IBM trends for data-related roles - (a)IBM Spaghetti plot for all jobs")
 
@@ -169,7 +169,7 @@ IBM H1B petitions see an overall decrease after 2017 (Fig 12 (a)). This is becau
 
 This downward trend is probably linked to IBM’s consulting sector combined with stricter government regulations. Despite this trend, the number of applications for specific data-related roles in IBM (Fig 12 (b)) seems to be unaffected by the broader downward trend.
 
-#### Other Consulting Companies
+##### Other Consulting Companies
 
 It would make sense that other consulting or non-tech companies should show trends similar to IBM, with a decreasing number of applications. This can be seen in both Deloitte and Accenture (Fig. 13 (a) and (b)). Even though Deloitte has been a major employer for data-related roles in the past 5 years, it has shown a sharp decrease in these roles after 2016 (Fig 13 (a)). This decline started before President Trump’s election, around 2015, when stricter regulations were implemented on working offsite while on H1B.
 
@@ -180,9 +180,9 @@ a\) Deloitte Consulting | b\) Accenture Consulting
 
 The worksite regulations implemented in 2015 can cause problems for consulting companies as a lot of consulting work may be off-site in another city and not in the official workplace. Also, consulting companies that deal with the U.S. Federal Government might not hire international students as the work might require the workers to be U.S. citizens.
 
-# Locations for Data-Related Jobs
+## Locations for Data-Related Jobs
 
-#### Nationwide Overview
+##### Nationwide Overview
 
 <iframe title="Interactive nationwide map of data-related H1B jobs" src="/gallery/h1b-map/data.html" frameborder="0" width="700" height="435" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
 
@@ -202,14 +202,14 @@ Wyoming and Montana have 2 and 5 H1B applications, respectively, in 2018. This i
 
 Upon taking a deeper look at the different jobs and the top states for those jobs, we can see how the number of applications for data-related roles is distributed among the top states. What is interesting to note here is that the Business Analyst role is more common in almost all states except Michigan, where Data Analyst applications are higher than Business Analyst applications. We can see that the majority of Data Scientist applications are coming from California, while Washington and New York follow right after.
 
-#### Regions of the United States
+##### Regions of the United States
 
 ![1 Point = 1 City. Color = Data position with the highest number of jobs in that city](/img/posts/2019-12-12-h1b-analysis/22.webp "Figure 16: 1 Point = 1 City. Color = Data position with the highest number of jobs in that city")
 *Figure 16: 1 Point = 1 City. Color = Data position with the highest number of jobs in that city*
 
 To find where it would be best to apply based on the type of data role, a deeper analysis is needed into which cities are best, based on the proportion of jobs available for each data role. In Figure 16, each point is a city, and the color of the city is determined by which data position accounted for the majority of applications in 2017 and 2018. Using two years for the analysis instead of one is better because it provides a clearer picture of data-related jobs. We can see many blue clusters forming on the East Coast, some black clusters forming in Michigan, and a greater variety of colors in California, the Bay Area, and Washington.
 
-#### The Western United States
+##### The Western United States
 
 The Western United States has two main states of interest for data-related roles, Washington and California.
 ![State of Washington and data-related roles in that state](/img/posts/2019-12-12-h1b-analysis/23.png "Figure 17: State of Washington and data-related roles in that state ")
@@ -220,19 +220,19 @@ Washington has a significant number of data-related roles, with Seattle having a
 
 If someone is pursuing a data scientist role or job title, the state of California seems to have the most variety and also the highest number of H1B applications for that role (668 H1B applications). The big red circles show that a large number of data scientists applied for H1B from the Bay Area (San Jose, San Francisco, and Oakland). This makes complete sense because of the presence of Silicon Valley, where many tech company headquarters are located, and the recent boom in data science jobs in the tech industry.
 
-#### The Northeastern United States
+##### The Northeastern United States
 
 ![The Northeastern States and data-related roles in those states](/img/posts/2019-12-12-h1b-analysis/25.png "Figure 19: The Northeastern States and data-related roles in those states")
 
 We see four main clusters on this map: Boston, New York, Philadelphia, and Washington DC. The majority of these clusters are blue, as the Northeast has a relatively large number of finance and insurance companies (+22.7% compared with other places in the United States), and these companies have a large number of business analyst or data analytics positions compared with other roles. The existence of some black clusters is an indication that this industry requires data analysts.
 
-#### The Midwestern United States
+##### The Midwestern United States
 
 ![Midwestern states and data-related roles in those states](/img/posts/2019-12-12-h1b-analysis/26.png "Figure 20: Midwestern states and data-related roles in those states")
 
 The Midwest shows relatively more black clusters compared with any other region. There is a large black cluster in Michigan, indicating a significant number of data analyst positions in Detroit, and a large blue cluster in Chicago, indicating a large number of business analyst positions.
 
-#### State of Tennessee
+##### State of Tennessee
 
 The final and most important analysis, relevant to the authors of this paper and the potential individuals reading it, is an analysis of the data-related job market for international students using H1B in the state of Tennessee.
 
@@ -246,7 +246,7 @@ This does not make Tennessee the best state for foreign students who are pursuin
 
 Figure 13 shows that there has been growth in data-related roles in the past 5 years, with 2018 showing the highest number of applications for data-related roles. This is promising, as it may mean a higher number of data-related roles for which employers will hire and sponsor international students in the years to come.
 
-# Conclusions
+## Conclusions
 
 To reiterate, the purpose of this data exploration was to examine trends in H1B visa applications and see how data-related jobs in the United States have changed over the past 5 years. This analysis can be used to help international students pursuing a data-related degree determine what type of jobs they should apply for and where they should consider moving in the future if they want to stay within the United States.
 
@@ -263,7 +263,7 @@ The best location to find a job as a data analyst or in data analytics is the No
 Finally, although Tennessee is not the best for international students pursuing data-related roles, there does seem to be a potential for growth since tech giants such as Amazon and Microsoft are creating more opportunities for jobs in the Nashville area in the future.
 
 
-# Slides
+## Slides
 <iframe title="Slides: Think Strategically and Get Jobs - H1B Visa Analysis" src="https://docs.google.com/presentation/d/e/2PACX-1vQR_hrMRbhVNpoudmrkJRcPi3lTcSG0g1lYYnMOElPjTcrC_y1Bxk16DdwxUCLruMuoQEPX0n04Zc8k/embed?start=false&loop=false&delayms=3000" frameborder="0" width="700" height="423" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
 
 *Hint: Project GitHub page: [H1B-visas-analysis](https://github.com/waittim/H1B-visas-analysis)*

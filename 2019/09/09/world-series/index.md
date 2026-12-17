@@ -16,7 +16,7 @@ First, import the package.
 library(tidyverse)
 ```
 
-# Introduction
+## Introduction
 
 > The World Series is the annual championship series of Major League Baseball (MLB) in North America, contested since 1903 between the American League (AL) champion team and the National League (NL) champion team. The winner of the World Series championship is determined through a best-of-seven playoff, and the winning team is awarded the Commissioner's Trophy. As the series is played during the fall season in North America, it is sometimes referred to as the Fall Classic.  
 *From [Wikipedia - World Series](https://en.wikipedia.org/wiki/World_Series)*
@@ -35,8 +35,8 @@ Parameter | Explanation
 $P_B$ | In any given game, the probability that the Braves win
 $P_Y = 1 - P_B$ | In any given game, the probability that the Yankees win
 
-# Questions
-### 1. What is the probability that the Braves win the World Series given that $P_B=0.55$?
+## Questions
+#### 1. What is the probability that the Braves win the World Series given that $P_B=0.55$?
 
 First, we need to set the values of $P_B$ and $P_Y$.
 ```r
@@ -71,7 +71,7 @@ When $P_B$ is $0.55$, the probability that the Braves win the World Series is $0
 
 
 
-### 2. What is the probability that the Braves win the World Series given that P<sub>B</sub>=x?
+#### 2. What is the probability that the Braves win the World Series given that P<sub>B</sub>=x?
 Now P<sub>B</sub> is not fixed, so we assume x can be any number between 0.5 and 1.
 
 First, we need to generate a series of P<sub>B</sub> and the probability results.
@@ -104,7 +104,7 @@ As we can see from this graph, when P<sub>B</sub> increases, the probability tha
 
 
 
-### 3. Suppose one could change the World Series to be best-of-9 or some other best-of-X series. What is the shortest series length so that P(Braves win World Series|P<sub>B</sub>=0.55) ≥ 0.8?
+#### 3. Suppose one could change the World Series to be best-of-9 or some other best-of-X series. What is the shortest series length so that P(Braves win World Series|P<sub>B</sub>=0.55) ≥ 0.8?
 
 As in the first question, P<sub>B</sub> needs to be 0.55. Now the series length is uncertain. The series length should be an odd number.
 ```r
@@ -136,7 +136,7 @@ p_shortest
 Now we have the shortest series length. It should be 71. In that situation, the probability that the Braves win the World Series is about 0.802.
 
 
-### 4. What is the shortest series length so that P(Braves win World Series|P<sub>B</sub>= x) ≥ 0.8? This will be a figure (see below) with P<sub>B</sub> on the x-axis and series length on the y-axis.
+#### 4. What is the shortest series length so that P(Braves win World Series|P<sub>B</sub>= x) ≥ 0.8? This will be a figure (see below) with P<sub>B</sub> on the x-axis and series length on the y-axis.
 Now P<sub>B</sub> is not fixed again, so we assume x can be any number between 0.51 and 1.
 
 First, we need to generate a sequence of P<sub>B</sub> values and a vector to save the length results for different P<sub>B</sub> values. In addition, we need a sequence of possible series lengths to test. The upper limit is 9999. If that is not enough, we can set a larger limit.
@@ -183,7 +183,7 @@ In this graph, as P<sub>B</sub> increases, the shortest series length required f
 
 
 
-### 5. Calculate $P(P_B=0.55\mid\text{Braves lose 3 games before winning a 4th game})$ under the assumption that either $P_B=0.55$ or $P_B=0.45$. Explain your solution.
+#### 5. Calculate $P(P_B=0.55\mid\text{Braves lose 3 games before winning a 4th game})$ under the assumption that either $P_B=0.55$ or $P_B=0.45$. Explain your solution.
 
 Let $A=\{P_B=0.55\}$ and let $B$ be the event that the Braves incur exactly 3 losses before their 4th win. Bayes' theorem gives
 

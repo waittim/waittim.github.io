@@ -14,7 +14,7 @@ tags:
     - Keynote
 ---
 
-![One-page visualization cheat sheet covering context, Gestalt principles, choosing an effective visual, focusing attention, design, structure, and storytelling]({{ "/img/posts/2019-09-13-visualization-cheatsheet/visual-cheatsheet.webp" | relative_url }} "Visualization cheat sheet")
+![One-page visualization cheat sheet covering context, Gestalt principles, choosing an effective visual, focusing attention, design, structure, and storytelling]({{ "/img/posts/2019-09-13-visualization-cheatsheet/visual-cheatsheet.webp" | relative_url }} "Visualization cheat sheet"){: width="2400" height="1800"}
 
 Created by **Zekun Wang**
 

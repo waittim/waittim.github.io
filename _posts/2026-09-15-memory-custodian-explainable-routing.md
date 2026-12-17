@@ -60,7 +60,7 @@ A deterministic router does not claim to understand a task better than an intell
 
 I covered the broader distinction between routing and retrieval in [Part 2](/2026/07/20/memory-custodian-tech-design/). v0.11.0 makes the omission side of that boundary explicit.
 
-![Explainable context routing in MemoryCustodian]({{ "/img/posts/2026-09-15-memory-custodian-explainable-routing/memorycustodian-explainable-routing.svg" | relative_url }})
+![Explainable context routing in MemoryCustodian]({{ "/img/posts/2026-09-15-memory-custodian-explainable-routing/memorycustodian-explainable-routing.svg" | relative_url }}){: width="1600" height="900"}
 
 *Figure 1. Explainable routing accounts for both selected context and explicit omissions. The manifest resolves declared task and scope inputs deterministically; completeness and budget diagnostics remain separate from semantic relevance.*
 
@@ -173,7 +173,7 @@ scripts/memory-custodian read \
   --explain
 ```
 
-![NightNotes read explain output in MemoryCustodian v0.11.0]({{ "/img/posts/2026-09-15-memory-custodian-explainable-routing/memorycustodian-nightnotes-read-explain.svg" | relative_url }})
+![NightNotes read explain output in MemoryCustodian v0.11.0]({{ "/img/posts/2026-09-15-memory-custodian-explainable-routing/memorycustodian-nightnotes-read-explain.svg" | relative_url }}){: width="1600" height="900"}
 
 *Figure 2. A clean-environment NightNotes `read --explain` excerpt in MemoryCustodian v0.11.0. Output ends before the rendered context contents.*
 

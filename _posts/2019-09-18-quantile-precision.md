@@ -19,7 +19,7 @@ tags:
 ---
 
 
-# Introduction
+## Introduction
 
 The median is an important quantity in data analysis. It represents the middle value of a data distribution. Estimates of the median, however, have a degree of uncertainty because (a) they are calculated from a finite sample and (b) the underlying data distribution is generally unknown. One important role of a data scientist is to quantify and communicate the degree of uncertainty in an analysis.
 
@@ -51,7 +51,7 @@ library(tidyverse)
 library(reshape2)
 ```
 
-# Standard Normal Distribution
+## Standard Normal Distribution
 
 First, we need to set up the initial parameters. For every simulation process, we will generate 200 values based on the standard normal distribution, and we will repeat the process 5,000 times.
 
@@ -129,7 +129,7 @@ ggplot(length_d_df, aes(x=density,y=mid95_length))+
 In this graph, we can see that when density is higher, the simulation error is lower.
 
 
-# Exponential Distribution
+## Exponential Distribution
 
 Distribution 2 is the exponential distribution with rate = 1.
 
@@ -183,7 +183,7 @@ ggplot(length_d_df, aes(x=density,y=mid95_length))+
 <img src="{{ "/img/posts/2019-09-18-quantile-precision/prob5-e2.png" | relative_url }}" alt="Middle 95 percent length versus exponential density" width="1254" height="748" loading="lazy" decoding="async">
 
 
-# Mixture Distribution 3
+## Mixture Distribution 3
 
 Distribution 3 is a mixture distribution defined by these functions.
 ```r
@@ -256,7 +256,7 @@ ggplot(length_d_df, aes(x=density,y=mid95_length))+
 ```
 <img src="{{ "/img/posts/2019-09-18-quantile-precision/prob5-m32.png" | relative_url }}" alt="Middle 95 percent length versus density for mixture distribution 3" width="1254" height="748" loading="lazy" decoding="async">
 
-# Mixture Distribution 4
+## Mixture Distribution 4
 
 Mixture Distribution 4 is the following mixture distribution.
 
@@ -333,7 +333,7 @@ ggplot(length_d_df, aes(x=density,y=mid95_length))+
 
 
 
-# Other Tests
+## Other Tests
 
 In this part, we will focus on situations where the sample size becomes 400, 800, and 1600.
 
